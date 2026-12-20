@@ -7,7 +7,7 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-sans);
+  --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
   --font-heading: var(--font-sans);
   --color-sidebar-ring: var(--sidebar-ring);
@@ -127,4 +127,13 @@
   html {
     @apply font-sans;
   }
+}
+/* Expectation body HTML from the curriculum (p, ul, li, em, strong, sub, sup) */
+.expectation ul,
+.expectation ol {
+  margin: 0.25rem 0 0.25rem 1.25rem;
+  list-style: disc;
+}
+.expectation p + p {
+  margin-top: 0.4rem;
 }

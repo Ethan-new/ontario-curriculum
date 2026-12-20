@@ -26,7 +26,7 @@ Run this first, and again whenever something looks off:
 .claude/skills/verify-ontario-curriculum/scripts/verify.sh doctor
 ```
 
-It prints `url= http= <title> pid= owner= commit=`. A healthy instance returns `http=200`, a `<title>` (currently `Create Next App`, from `metadata` in `src/app/layout.tsx`), and the commit you expect. It exits 1 with `UNHEALTHY` otherwise. If the page shows an error overlay, read `.verify/dev.log` when you started the server, or `.next/dev/logs/next-development.log` when you reused one.
+It prints `url= http= <title> pid= owner= commit=`. A healthy instance returns `http=200`, a `<title>` (currently `Curriculum Explorer — Ontario expectations, instantly`, from `metadata` in `src/app/layout.tsx`), and the commit you expect. It exits 1 with `UNHEALTHY` otherwise. If the page shows an error overlay, read `.verify/dev.log` when you started the server, or `.next/dev/logs/next-development.log` when you reused one.
 
 ## Drive
 

@@ -1,0 +1,3506 @@
+{
+ "generatedAt": "2026-12-18",
+ "subjects": [
+  {
+   "slug": "elementary-fsl",
+   "title": "French as a Second Language",
+   "level": "elementary",
+   "year": 2013,
+   "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-fsl",
+   "courses": [
+    {
+     "slug": "core-g4",
+     "label": "Grade 4 · Core French Program",
+     "name": "Core French Program",
+     "code": null,
+     "grade": "4",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-fsl",
+     "count": 44
+    },
+    {
+     "slug": "core-g5",
+     "label": "Grade 5 · Core French Program",
+     "name": "Core French Program",
+     "code": null,
+     "grade": "5",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-fsl",
+     "count": 44
+    },
+    {
+     "slug": "core-g6",
+     "label": "Grade 6 · Core French Program",
+     "name": "Core French Program",
+     "code": null,
+     "grade": "6",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-fsl",
+     "count": 44
+    },
+    {
+     "slug": "core-g7",
+     "label": "Grade 7 · Core French Program",
+     "name": "Core French Program",
+     "code": null,
+     "grade": "7",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-fsl",
+     "count": 45
+    },
+    {
+     "slug": "core-g8",
+     "label": "Grade 8 · Core French Program",
+     "name": "Core French Program",
+     "code": null,
+     "grade": "8",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-fsl",
+     "count": 45
+    },
+    {
+     "slug": "extended-g4",
+     "label": "Grade 4 · Extended French",
+     "name": "Extended French",
+     "code": null,
+     "grade": "4",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-fsl",
+     "count": 51
+    },
+    {
+     "slug": "extended-g5",
+     "label": "Grade 5 · Extended French",
+     "name": "Extended French",
+     "code": null,
+     "grade": "5",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-fsl",
+     "count": 51
+    },
+    {
+     "slug": "extended-g6",
+     "label": "Grade 6 · Extended French",
+     "name": "Extended French",
+     "code": null,
+     "grade": "6",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-fsl",
+     "count": 51
+    },
+    {
+     "slug": "extended-g7",
+     "label": "Grade 7 · Extended French",
+     "name": "Extended French",
+     "code": null,
+     "grade": "7",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-fsl",
+     "count": 52
+    },
+    {
+     "slug": "extended-g8",
+     "label": "Grade 8 · Extended French",
+     "name": "Extended French",
+     "code": null,
+     "grade": "8",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-fsl",
+     "count": 52
+    },
+    {
+     "slug": "immersion-g1",
+     "label": "Grade 1 · French Immersion Program",
+     "name": "French Immersion Program",
+     "code": null,
+     "grade": "1",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-fsl",
+     "count": 51
+    },
+    {
+     "slug": "immersion-g2",
+     "label": "Grade 2 · French Immersion Program",
+     "name": "French Immersion Program",
+     "code": null,
+     "grade": "2",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-fsl",
+     "count": 51
+    },
+    {
+     "slug": "immersion-g3",
+     "label": "Grade 3 · French Immersion Program",
+     "name": "French Immersion Program",
+     "code": null,
+     "grade": "3",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-fsl",
+     "count": 51
+    },
+    {
+     "slug": "immersion-g4",
+     "label": "Grade 4 · French Immersion Program",
+     "name": "French Immersion Program",
+     "code": null,
+     "grade": "4",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-fsl",
+     "count": 52
+    },
+    {
+     "slug": "immersion-g5",
+     "label": "Grade 5 · French Immersion Program",
+     "name": "French Immersion Program",
+     "code": null,
+     "grade": "5",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-fsl",
+     "count": 52
+    },
+    {
+     "slug": "immersion-g6",
+     "label": "Grade 6 · French Immersion Program",
+     "name": "French Immersion Program",
+     "code": null,
+     "grade": "6",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-fsl",
+     "count": 52
+    },
+    {
+     "slug": "immersion-g7",
+     "label": "Grade 7 · French Immersion Program",
+     "name": "French Immersion Program",
+     "code": null,
+     "grade": "7",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-fsl",
+     "count": 52
+    },
+    {
+     "slug": "immersion-g8",
+     "label": "Grade 8 · French Immersion Program",
+     "name": "French Immersion Program",
+     "code": null,
+     "grade": "8",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-fsl",
+     "count": 52
+    }
+   ]
+  },
+  {
+   "slug": "elementary-health-and-physical-education",
+   "title": "Health and Physical Education",
+   "level": "elementary",
+   "year": 2019,
+   "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-health-and-physical-education",
+   "courses": [
+    {
+     "slug": "grade-1",
+     "label": "Grade 1 · Health and Physical Education",
+     "name": "Health and Physical Education",
+     "code": null,
+     "grade": "1",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-health-and-physical-education",
+     "count": 43
+    },
+    {
+     "slug": "grade-2",
+     "label": "Grade 2 · Health and Physical Education",
+     "name": "Health and Physical Education",
+     "code": null,
+     "grade": "2",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-health-and-physical-education",
+     "count": 44
+    },
+    {
+     "slug": "grade-3",
+     "label": "Grade 3 · Health and Physical Education",
+     "name": "Health and Physical Education",
+     "code": null,
+     "grade": "3",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-health-and-physical-education",
+     "count": 44
+    },
+    {
+     "slug": "grade-4",
+     "label": "Grade 4 · Health and Physical Education",
+     "name": "Health and Physical Education",
+     "code": null,
+     "grade": "4",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-health-and-physical-education",
+     "count": 45
+    },
+    {
+     "slug": "grade-5",
+     "label": "Grade 5 · Health and Physical Education",
+     "name": "Health and Physical Education",
+     "code": null,
+     "grade": "5",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-health-and-physical-education",
+     "count": 46
+    },
+    {
+     "slug": "grade-6",
+     "label": "Grade 6 · Health and Physical Education",
+     "name": "Health and Physical Education",
+     "code": null,
+     "grade": "6",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-health-and-physical-education",
+     "count": 45
+    },
+    {
+     "slug": "grade-7",
+     "label": "Grade 7 · Health and Physical Education",
+     "name": "Health and Physical Education",
+     "code": null,
+     "grade": "7",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-health-and-physical-education",
+     "count": 44
+    },
+    {
+     "slug": "grade-8",
+     "label": "Grade 8 · Health and Physical Education",
+     "name": "Health and Physical Education",
+     "code": null,
+     "grade": "8",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-health-and-physical-education",
+     "count": 44
+    }
+   ]
+  },
+  {
+   "slug": "kindergarten",
+   "title": "Kindergarten",
+   "level": "elementary",
+   "year": 2026,
+   "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/kindergarten",
+   "courses": [
+    {
+     "slug": "jk-sk",
+     "label": "Kindergarten · Kindergarten Curriculum (2026)",
+     "name": "Kindergarten Curriculum (2026)",
+     "code": null,
+     "grade": "Kindergarten",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/kindergarten",
+     "count": 127
+    }
+   ]
+  },
+  {
+   "slug": "elementary-language",
+   "title": "Language",
+   "level": "elementary",
+   "year": 2023,
+   "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-language",
+   "courses": [
+    {
+     "slug": "grade-1",
+     "label": "Grade 1 · Language",
+     "name": "Language",
+     "code": null,
+     "grade": "1",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-language",
+     "count": 75
+    },
+    {
+     "slug": "grade-2",
+     "label": "Grade 2 · Language",
+     "name": "Language",
+     "code": null,
+     "grade": "2",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-language",
+     "count": 73
+    },
+    {
+     "slug": "grade-3",
+     "label": "Grade 3 · Language",
+     "name": "Language",
+     "code": null,
+     "grade": "3",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-language",
+     "count": 73
+    },
+    {
+     "slug": "grade-4",
+     "label": "Grade 4 · Language",
+     "name": "Language",
+     "code": null,
+     "grade": "4",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-language",
+     "count": 71
+    },
+    {
+     "slug": "grade-5",
+     "label": "Grade 5 · Language",
+     "name": "Language",
+     "code": null,
+     "grade": "5",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-language",
+     "count": 71
+    },
+    {
+     "slug": "grade-6",
+     "label": "Grade 6 · Language",
+     "name": "Language",
+     "code": null,
+     "grade": "6",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-language",
+     "count": 71
+    },
+    {
+     "slug": "grade-7",
+     "label": "Grade 7 · Language",
+     "name": "Language",
+     "code": null,
+     "grade": "7",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-language",
+     "count": 71
+    },
+    {
+     "slug": "grade-8",
+     "label": "Grade 8 · Language",
+     "name": "Language",
+     "code": null,
+     "grade": "8",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-language",
+     "count": 71
+    }
+   ]
+  },
+  {
+   "slug": "elementary-mathematics",
+   "title": "Mathematics",
+   "level": "elementary",
+   "year": 2020,
+   "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-mathematics",
+   "courses": [
+    {
+     "slug": "g1-math",
+     "label": "Grade 1 · Mathematics",
+     "name": "Mathematics",
+     "code": null,
+     "grade": "1",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-mathematics",
+     "count": 50
+    },
+    {
+     "slug": "g2-math",
+     "label": "Grade 2 · Mathematics",
+     "name": "Mathematics",
+     "code": null,
+     "grade": "2",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-mathematics",
+     "count": 51
+    },
+    {
+     "slug": "g3-math",
+     "label": "Grade 3 · Mathematics",
+     "name": "Mathematics",
+     "code": null,
+     "grade": "3",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-mathematics",
+     "count": 58
+    },
+    {
+     "slug": "g4-math",
+     "label": "Grade 4 · Mathematics",
+     "name": "Mathematics",
+     "code": null,
+     "grade": "4",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-mathematics",
+     "count": 60
+    },
+    {
+     "slug": "g5-math",
+     "label": "Grade 5 · Mathematics",
+     "name": "Mathematics",
+     "code": null,
+     "grade": "5",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-mathematics",
+     "count": 63
+    },
+    {
+     "slug": "g6-math",
+     "label": "Grade 6 · Mathematics",
+     "name": "Mathematics",
+     "code": null,
+     "grade": "6",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-mathematics",
+     "count": 63
+    },
+    {
+     "slug": "g7-math",
+     "label": "Grade 7 · Mathematics",
+     "name": "Mathematics",
+     "code": null,
+     "grade": "7",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-mathematics",
+     "count": 64
+    },
+    {
+     "slug": "g8-math",
+     "label": "Grade 8 · Mathematics",
+     "name": "Mathematics",
+     "code": null,
+     "grade": "8",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-mathematics",
+     "count": 56
+    }
+   ]
+  },
+  {
+   "slug": "ele-indigenous-languages",
+   "title": "Native Languages",
+   "level": "elementary",
+   "year": 2001,
+   "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/ele-indigenous-languages",
+   "courses": [
+    {
+     "slug": "grade-1",
+     "label": "Grade 1 · Native Languages",
+     "name": "Native Languages",
+     "code": null,
+     "grade": "1",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/ele-indigenous-languages",
+     "count": 0
+    },
+    {
+     "slug": "grade-2",
+     "label": "Grade 2 · Native Languages",
+     "name": "Native Languages",
+     "code": null,
+     "grade": "2",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/ele-indigenous-languages",
+     "count": 0
+    },
+    {
+     "slug": "grade-3",
+     "label": "Grade 3 · Native Languages",
+     "name": "Native Languages",
+     "code": null,
+     "grade": "3",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/ele-indigenous-languages",
+     "count": 0
+    },
+    {
+     "slug": "grade-4",
+     "label": "Grade 4 · Native Languages",
+     "name": "Native Languages",
+     "code": null,
+     "grade": "4",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/ele-indigenous-languages",
+     "count": 0
+    },
+    {
+     "slug": "grade-5",
+     "label": "Grade 5 · Native Languages",
+     "name": "Native Languages",
+     "code": null,
+     "grade": "5",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/ele-indigenous-languages",
+     "count": 0
+    },
+    {
+     "slug": "grade-6",
+     "label": "Grade 6 · Native Languages",
+     "name": "Native Languages",
+     "code": null,
+     "grade": "6",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/ele-indigenous-languages",
+     "count": 0
+    },
+    {
+     "slug": "grade-7",
+     "label": "Grade 7 · Native Languages",
+     "name": "Native Languages",
+     "code": null,
+     "grade": "7",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/ele-indigenous-languages",
+     "count": 0
+    },
+    {
+     "slug": "grade-8",
+     "label": "Grade 8 · Native Languages",
+     "name": "Native Languages",
+     "code": null,
+     "grade": "8",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/ele-indigenous-languages",
+     "count": 0
+    }
+   ]
+  },
+  {
+   "slug": "science-technology",
+   "title": "Science and Technology",
+   "level": "elementary",
+   "year": 2022,
+   "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/science-technology",
+   "courses": [
+    {
+     "slug": "grade-1",
+     "label": "Grade 1 · Science and Technology",
+     "name": "Science and Technology",
+     "code": null,
+     "grade": "1",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/science-technology",
+     "count": 55
+    },
+    {
+     "slug": "grade-2",
+     "label": "Grade 2 · Science and Technology",
+     "name": "Science and Technology",
+     "code": null,
+     "grade": "2",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/science-technology",
+     "count": 52
+    },
+    {
+     "slug": "grade-3",
+     "label": "Grade 3 · Science and Technology",
+     "name": "Science and Technology",
+     "code": null,
+     "grade": "3",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/science-technology",
+     "count": 55
+    },
+    {
+     "slug": "grade-4",
+     "label": "Grade 4 · Science and Technology",
+     "name": "Science and Technology",
+     "code": null,
+     "grade": "4",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/science-technology",
+     "count": 55
+    },
+    {
+     "slug": "grade-5",
+     "label": "Grade 5 · Science and Technology",
+     "name": "Science and Technology",
+     "code": null,
+     "grade": "5",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/science-technology",
+     "count": 53
+    },
+    {
+     "slug": "grade-6",
+     "label": "Grade 6 · Science and Technology",
+     "name": "Science and Technology",
+     "code": null,
+     "grade": "6",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/science-technology",
+     "count": 55
+    },
+    {
+     "slug": "grade-7",
+     "label": "Grade 7 · Science and Technology",
+     "name": "Science and Technology",
+     "code": null,
+     "grade": "7",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/science-technology",
+     "count": 61
+    },
+    {
+     "slug": "grade-8",
+     "label": "Grade 8 · Science and Technology",
+     "name": "Science and Technology",
+     "code": null,
+     "grade": "8",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/science-technology",
+     "count": 63
+    }
+   ]
+  },
+  {
+   "slug": "elementary-sshg",
+   "title": "Social Studies, History, and Geography",
+   "level": "elementary",
+   "year": null,
+   "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-sshg",
+   "courses": [
+    {
+     "slug": "history-g7",
+     "label": "Grade 7 · History (effective beginning in the 2026–27 school year)",
+     "name": "History (effective beginning in the 2026–27 school year)",
+     "code": null,
+     "grade": "7",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-sshg",
+     "count": 42
+    },
+    {
+     "slug": "history-g8",
+     "label": "Grade 8 · History (effective beginning in the 2026–27 school year)",
+     "name": "History (effective beginning in the 2026–27 school year)",
+     "code": null,
+     "grade": "8",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-sshg",
+     "count": 43
+    },
+    {
+     "slug": "g1",
+     "label": "Grade 1 · Social Studies",
+     "name": "Social Studies",
+     "code": null,
+     "grade": "1",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-sshg",
+     "count": 39
+    },
+    {
+     "slug": "g2-ss",
+     "label": "Grade 2 · Social Studies",
+     "name": "Social Studies",
+     "code": null,
+     "grade": "2",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-sshg",
+     "count": 40
+    },
+    {
+     "slug": "g3-ss",
+     "label": "Grade 3 · Social Studies",
+     "name": "Social Studies",
+     "code": null,
+     "grade": "3",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-sshg",
+     "count": 40
+    },
+    {
+     "slug": "g4-ss",
+     "label": "Grade 4 · Social Studies",
+     "name": "Social Studies",
+     "code": null,
+     "grade": "4",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-sshg",
+     "count": 42
+    },
+    {
+     "slug": "g5-ss",
+     "label": "Grade 5 · Social Studies",
+     "name": "Social Studies",
+     "code": null,
+     "grade": "5",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-sshg",
+     "count": 41
+    },
+    {
+     "slug": "g6-ss",
+     "label": "Grade 6 · Social Studies",
+     "name": "Social Studies",
+     "code": null,
+     "grade": "6",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-sshg",
+     "count": 46
+    },
+    {
+     "slug": "g7-geo",
+     "label": "Grade 7 · Geography",
+     "name": "Geography",
+     "code": null,
+     "grade": "7",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-sshg",
+     "count": 43
+    },
+    {
+     "slug": "g8-geo",
+     "label": "Grade 8 · Geography",
+     "name": "Geography",
+     "code": null,
+     "grade": "8",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-sshg",
+     "count": 41
+    }
+   ]
+  },
+  {
+   "slug": "elementary-arts",
+   "title": "The Arts",
+   "level": "elementary",
+   "year": 2009,
+   "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-arts",
+   "courses": [
+    {
+     "slug": "grade-1",
+     "label": "Grade 1 · The Arts",
+     "name": "The Arts",
+     "code": null,
+     "grade": "1",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-arts",
+     "count": 50
+    },
+    {
+     "slug": "grade-2",
+     "label": "Grade 2 · The Arts",
+     "name": "The Arts",
+     "code": null,
+     "grade": "2",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-arts",
+     "count": 50
+    },
+    {
+     "slug": "grade-3",
+     "label": "Grade 3 · The Arts",
+     "name": "The Arts",
+     "code": null,
+     "grade": "3",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-arts",
+     "count": 50
+    },
+    {
+     "slug": "grade-4",
+     "label": "Grade 4 · The Arts",
+     "name": "The Arts",
+     "code": null,
+     "grade": "4",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-arts",
+     "count": 50
+    },
+    {
+     "slug": "grade-5",
+     "label": "Grade 5 · The Arts",
+     "name": "The Arts",
+     "code": null,
+     "grade": "5",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-arts",
+     "count": 50
+    },
+    {
+     "slug": "grade-6",
+     "label": "Grade 6 · The Arts",
+     "name": "The Arts",
+     "code": null,
+     "grade": "6",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-arts",
+     "count": 50
+    },
+    {
+     "slug": "grade-7",
+     "label": "Grade 7 · The Arts",
+     "name": "The Arts",
+     "code": null,
+     "grade": "7",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-arts",
+     "count": 50
+    },
+    {
+     "slug": "grade-8",
+     "label": "Grade 8 · The Arts",
+     "name": "The Arts",
+     "code": null,
+     "grade": "8",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-arts",
+     "count": 50
+    }
+   ]
+  },
+  {
+   "slug": "american-sign-language-as-a-second-language",
+   "title": "American Sign Language as a Second Language",
+   "level": "secondary",
+   "year": 2021,
+   "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/american-sign-language-as-a-second-language",
+   "courses": [
+    {
+     "slug": "asl-second-language-l1",
+     "label": "LASBO American Sign Language as a Second Language",
+     "name": "American Sign Language as a Second Language",
+     "code": "LASBO",
+     "grade": "9",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/american-sign-language-as-a-second-language/courses/asl-second-language-l1",
+     "count": 45
+    }
+   ]
+  },
+  {
+   "slug": "business-studies",
+   "title": "Business Studies",
+   "level": "secondary",
+   "year": null,
+   "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/business-studies",
+   "courses": [
+    {
+     "slug": "bem1o",
+     "label": "BEM1O Building the Entrepreneurial Mindset",
+     "name": "Building the Entrepreneurial Mindset",
+     "code": "BEM1O",
+     "grade": "9",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/business-studies/courses/bem1o",
+     "count": 45
+    },
+    {
+     "slug": "bep2o",
+     "label": "BEP2O Launching and Leading a Business",
+     "name": "Launching and Leading a Business",
+     "code": "BEP2O",
+     "grade": "10",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/business-studies/courses/bep2o",
+     "count": 60
+    },
+    {
+     "slug": "baf3m-pdf",
+     "label": "BAF3M Financial Accounting Fundamentals",
+     "name": "Financial Accounting Fundamentals",
+     "code": "BAF3M",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/business-studies/courses/baf3m-pdf",
+     "count": 0
+    },
+    {
+     "slug": "bai3e-pdf",
+     "label": "BAI3E Accounting Essentials",
+     "name": "Accounting Essentials",
+     "code": "BAI3E",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/business-studies/courses/bai3e-pdf",
+     "count": 0
+    },
+    {
+     "slug": "bat4m-pdf",
+     "label": "BAT4M Financial Accounting Principles",
+     "name": "Financial Accounting Principles",
+     "code": "BAT4M",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/business-studies/courses/bat4m-pdf",
+     "count": 0
+    },
+    {
+     "slug": "ban4e-pdf",
+     "label": "BAN4E Accounting for a Small Business",
+     "name": "Accounting for a Small Business",
+     "code": "BAN4E",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/business-studies/courses/ban4e-pdf",
+     "count": 0
+    },
+    {
+     "slug": "bdi3c-pdf",
+     "label": "BDI3C Entrepreneurship: The Venture",
+     "name": "Entrepreneurship: The Venture",
+     "code": "BDI3C",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/business-studies/courses/bdi3c-pdf",
+     "count": 0
+    },
+    {
+     "slug": "bdp3o-pdf",
+     "label": "BDP3O Entrepreneurship: The Enterprising Person",
+     "name": "Entrepreneurship: The Enterprising Person",
+     "code": "BDP3O",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/business-studies/courses/bdp3o-pdf",
+     "count": 0
+    },
+    {
+     "slug": "bmi3c-pdf",
+     "label": "BMI3C Marketing: Goods, Services, Events",
+     "name": "Marketing: Goods, Services, Events",
+     "code": "BMI3C",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/business-studies/courses/bmi3c-pdf",
+     "count": 0
+    },
+    {
+     "slug": "bbb4m-pdf",
+     "label": "BBB4M International Business Fundamentals",
+     "name": "International Business Fundamentals",
+     "code": "BBB4M",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/business-studies/courses/bbb4m-pdf",
+     "count": 0
+    },
+    {
+     "slug": "bdv4c-pdf",
+     "label": "BDV4C Entrepreneurship: Venture Planning in an Electronic Age",
+     "name": "Entrepreneurship: Venture Planning in an Electronic Age",
+     "code": "BDV4C",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/business-studies/courses/bdv4c-pdf",
+     "count": 0
+    },
+    {
+     "slug": "bmx3e-pdf",
+     "label": "BMX3E Marketing: Retail and Service",
+     "name": "Marketing: Retail and Service",
+     "code": "BMX3E",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/business-studies/courses/bmx3e-pdf",
+     "count": 0
+    },
+    {
+     "slug": "bbb4e-pdf",
+     "label": "BBB4E International Business Essentials",
+     "name": "International Business Essentials",
+     "code": "BBB4E",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/business-studies/courses/bbb4e-pdf",
+     "count": 0
+    },
+    {
+     "slug": "bta3o-pdf",
+     "label": "BTA3O Information and Communication Technology: The Digital Environment",
+     "name": "Information and Communication Technology: The Digital Environment",
+     "code": "BTA3O",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/business-studies/courses/bta3o-pdf",
+     "count": 0
+    },
+    {
+     "slug": "btx4c-pdf",
+     "label": "BTX4C Information and Communication Technology: Multimedia Solutions",
+     "name": "Information and Communication Technology: Multimedia Solutions",
+     "code": "BTX4C",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/business-studies/courses/btx4c-pdf",
+     "count": 0
+    },
+    {
+     "slug": "boh4m-pdf",
+     "label": "BOH4M Business Leadership: Management Fundamentals",
+     "name": "Business Leadership: Management Fundamentals",
+     "code": "BOH4M",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/business-studies/courses/boh4m-pdf",
+     "count": 0
+    },
+    {
+     "slug": "btx4e-pdf",
+     "label": "BTX4E Information and Communication Technology in the Workplace",
+     "name": "Information and Communication Technology in the Workplace",
+     "code": "BTX4E",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/business-studies/courses/btx4e-pdf",
+     "count": 0
+    },
+    {
+     "slug": "bog4e-pdf",
+     "label": "BOG4E Business Leadership: Becoming a Manager",
+     "name": "Business Leadership: Becoming a Manager",
+     "code": "BOG4E",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/business-studies/courses/bog4e-pdf",
+     "count": 0
+    }
+   ]
+  },
+  {
+   "slug": "canadian-and-world-studies",
+   "title": "Canadian and World Studies",
+   "level": "secondary",
+   "year": null,
+   "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/canadian-and-world-studies",
+   "courses": [
+    {
+     "slug": "chc2d",
+     "label": "CHC2D Canadian History since World War I (effective beginning in the 2026–27 school year)",
+     "name": "Canadian History since World War I (effective beginning in the 2026–27 school year)",
+     "code": "CHC2D",
+     "grade": "10",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/canadian-and-world-studies/courses/chc2d",
+     "count": 89
+    },
+    {
+     "slug": "chc2p",
+     "label": "CHC2P Canadian History since World War I (effective beginning in the 2026–27 school year)",
+     "name": "Canadian History since World War I (effective beginning in the 2026–27 school year)",
+     "code": "CHC2P",
+     "grade": "10",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/canadian-and-world-studies/courses/chc2p",
+     "count": 81
+    },
+    {
+     "slug": "cgc1w",
+     "label": "CGC1W Exploring Canadian Geography",
+     "name": "Exploring Canadian Geography",
+     "code": "CGC1W",
+     "grade": "9",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/canadian-and-world-studies/courses/cgc1w",
+     "count": 61
+    },
+    {
+     "slug": "chv2o",
+     "label": "CHV2O Civics and Citizenship",
+     "name": "Civics and Citizenship",
+     "code": "CHV2O",
+     "grade": "10",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/canadian-and-world-studies/courses/chv2o",
+     "count": 43
+    },
+    {
+     "slug": "cie3m-pdf",
+     "label": "CIE3M The Individual and the Economy",
+     "name": "The Individual and the Economy",
+     "code": "CIE3M",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/canadian-and-world-studies/courses/cie3m-pdf",
+     "count": 0
+    },
+    {
+     "slug": "cia4u-pdf",
+     "label": "CIA4U Analysing Current Economic Issues",
+     "name": "Analysing Current Economic Issues",
+     "code": "CIA4U",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/canadian-and-world-studies/courses/cia4u-pdf",
+     "count": 0
+    },
+    {
+     "slug": "cic4e-pdf",
+     "label": "CIC4E Making Personal Economic Choices",
+     "name": "Making Personal Economic Choices",
+     "code": "CIC4E",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/canadian-and-world-studies/courses/cic4e-pdf",
+     "count": 0
+    },
+    {
+     "slug": "cgd3m-pdf",
+     "label": "CGD3M Regional Geography",
+     "name": "Regional Geography",
+     "code": "CGD3M",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/canadian-and-world-studies/courses/cgd3m-pdf",
+     "count": 0
+    },
+    {
+     "slug": "cgf3m-pdf",
+     "label": "CGF3M Forces of Nature: Physical Processes and Disasters",
+     "name": "Forces of Nature: Physical Processes and Disasters",
+     "code": "CGF3M",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/canadian-and-world-studies/courses/cgf3m-pdf",
+     "count": 0
+    },
+    {
+     "slug": "cgg3o-pdf",
+     "label": "CGG3O Travel and Tourism: A Geographic Perspective",
+     "name": "Travel and Tourism: A Geographic Perspective",
+     "code": "CGG3O",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/canadian-and-world-studies/courses/cgg3o-pdf",
+     "count": 0
+    },
+    {
+     "slug": "cgw4u-pdf",
+     "label": "CGW4U World Issues: A Geographic Analysis",
+     "name": "World Issues: A Geographic Analysis",
+     "code": "CGW4U",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/canadian-and-world-studies/courses/cgw4u-pdf",
+     "count": 0
+    },
+    {
+     "slug": "cgw4c-pdf",
+     "label": "CGW4C World Issues: A Geographic Analysis",
+     "name": "World Issues: A Geographic Analysis",
+     "code": "CGW4C",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/canadian-and-world-studies/courses/cgw4c-pdf",
+     "count": 0
+    },
+    {
+     "slug": "cgt3o-pdf",
+     "label": "CGT3O Introduction to Spatial Technologies",
+     "name": "Introduction to Spatial Technologies",
+     "code": "CGT3O",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/canadian-and-world-studies/courses/cgt3o-pdf",
+     "count": 0
+    },
+    {
+     "slug": "cgu4m-pdf",
+     "label": "CGU4M World Geography: Urban Patterns and Population Issues",
+     "name": "World Geography: Urban Patterns and Population Issues",
+     "code": "CGU4M",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/canadian-and-world-studies/courses/cgu4m-pdf",
+     "count": 0
+    },
+    {
+     "slug": "cgr4m-pdf",
+     "label": "CGR4M The Environment and Resource Management",
+     "name": "The Environment and Resource Management",
+     "code": "CGR4M",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/canadian-and-world-studies/courses/cgr4m-pdf",
+     "count": 0
+    },
+    {
+     "slug": "cgo4m-pdf",
+     "label": "CGO4M Spatial Technologies in Action",
+     "name": "Spatial Technologies in Action",
+     "code": "CGO4M",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/canadian-and-world-studies/courses/cgo4m-pdf",
+     "count": 0
+    },
+    {
+     "slug": "cgr4e-pdf",
+     "label": "CGR4E Living in a Sustainable World",
+     "name": "Living in a Sustainable World",
+     "code": "CGR4E",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/canadian-and-world-studies/courses/cgr4e-pdf",
+     "count": 0
+    },
+    {
+     "slug": "cha3u-pdf",
+     "label": "CHA3U American History",
+     "name": "American History",
+     "code": "CHA3U",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/canadian-and-world-studies/courses/cha3u-pdf",
+     "count": 0
+    },
+    {
+     "slug": "chw3m-pdf",
+     "label": "CHW3M World History to the End of the Fifteenth Century",
+     "name": "World History to the End of the Fifteenth Century",
+     "code": "CHW3M",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/canadian-and-world-studies/courses/chw3m-pdf",
+     "count": 0
+    },
+    {
+     "slug": "che3o-pdf",
+     "label": "CHE3O Origins and Citizenship: The History of a Canadian Ethnic Group",
+     "name": "Origins and Citizenship: The History of a Canadian Ethnic Group",
+     "code": "CHE3O",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/canadian-and-world-studies/courses/che3o-pdf",
+     "count": 0
+    },
+    {
+     "slug": "cht3o-pdf",
+     "label": "CHT3O World History since 1900: Global and Regional Interactions",
+     "name": "World History since 1900: Global and Regional Interactions",
+     "code": "CHT3O",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/canadian-and-world-studies/courses/cht3o-pdf",
+     "count": 0
+    },
+    {
+     "slug": "chi4u-pdf",
+     "label": "CHI4U Canada: History, Identity, and Culture",
+     "name": "Canada: History, Identity, and Culture",
+     "code": "CHI4U",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/canadian-and-world-studies/courses/chi4u-pdf",
+     "count": 0
+    },
+    {
+     "slug": "chy4u-pdf",
+     "label": "CHY4U World History since the Fifteenth Century",
+     "name": "World History since the Fifteenth Century",
+     "code": "CHY4U",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/canadian-and-world-studies/courses/chy4u-pdf",
+     "count": 0
+    },
+    {
+     "slug": "chy4c-pdf",
+     "label": "CHY4C World History since the Fifteenth Century",
+     "name": "World History since the Fifteenth Century",
+     "code": "CHY4C",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/canadian-and-world-studies/courses/chy4c-pdf",
+     "count": 0
+    },
+    {
+     "slug": "chm4e-pdf",
+     "label": "CHM4E Adventures in World History",
+     "name": "Adventures in World History",
+     "code": "CHM4E",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/canadian-and-world-studies/courses/chm4e-pdf",
+     "count": 0
+    },
+    {
+     "slug": "clu3m-pdf",
+     "label": "CLU3M Understanding Canadian Law",
+     "name": "Understanding Canadian Law",
+     "code": "CLU3M",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/canadian-and-world-studies/courses/clu3m-pdf",
+     "count": 0
+    },
+    {
+     "slug": "clu3e-pdf",
+     "label": "CLU3E Understanding Canadian Law in Everyday Life",
+     "name": "Understanding Canadian Law in Everyday Life",
+     "code": "CLU3E",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/canadian-and-world-studies/courses/clu3e-pdf",
+     "count": 0
+    },
+    {
+     "slug": "cln4u-pdf",
+     "label": "CLN4U Canadian and International Law",
+     "name": "Canadian and International Law",
+     "code": "CLN4U",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/canadian-and-world-studies/courses/cln4u-pdf",
+     "count": 0
+    },
+    {
+     "slug": "cln4c-pdf",
+     "label": "CLN4C Legal Studies",
+     "name": "Legal Studies",
+     "code": "CLN4C",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/canadian-and-world-studies/courses/cln4c-pdf",
+     "count": 0
+    },
+    {
+     "slug": "cpc3o-pdf",
+     "label": "CPC3O Politics in Action: Making Change",
+     "name": "Politics in Action: Making Change",
+     "code": "CPC3O",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/canadian-and-world-studies/courses/cpc3o-pdf",
+     "count": 0
+    },
+    {
+     "slug": "cpw4u-pdf",
+     "label": "CPW4U Canadian and International Politics",
+     "name": "Canadian and International Politics",
+     "code": "CPW4U",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/canadian-and-world-studies/courses/cpw4u-pdf",
+     "count": 0
+    }
+   ]
+  },
+  {
+   "slug": "classical-studies-intl-languages",
+   "title": "Classical Studies and International Languages",
+   "level": "secondary",
+   "year": 2016,
+   "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/classical-studies-intl-languages",
+   "courses": [
+    {
+     "slug": "lvgbd-lvlbd",
+     "label": "LVGBD/LVLBD Classical Languages (Ancient Greek/Latin)",
+     "name": "Classical Languages (Ancient Greek/Latin)",
+     "code": "LVGBD/LVLBD",
+     "grade": null,
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/classical-studies-intl-languages/courses/lvgbd-lvlbd",
+     "count": 38
+    },
+    {
+     "slug": "lvgcu-lvlcu",
+     "label": "LVGCU/LVLCU Classical Languages (Ancient Greek/Latin)",
+     "name": "Classical Languages (Ancient Greek/Latin)",
+     "code": "LVGCU/LVLCU",
+     "grade": null,
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/classical-studies-intl-languages/courses/lvgcu-lvlcu",
+     "count": 38
+    },
+    {
+     "slug": "lvgdu-lvldu",
+     "label": "LVGDU/LVLDU Classical Languages (Ancient Greek/Latin)",
+     "name": "Classical Languages (Ancient Greek/Latin)",
+     "code": "LVGDU/LVLDU",
+     "grade": null,
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/classical-studies-intl-languages/courses/lvgdu-lvldu",
+     "count": 38
+    },
+    {
+     "slug": "lvv4u",
+     "label": "LVV4U Classical Civilization",
+     "name": "Classical Civilization",
+     "code": "LVV4U",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/classical-studies-intl-languages/courses/lvv4u",
+     "count": 66
+    },
+    {
+     "slug": "lbabd-ldybd",
+     "label": "LBABD – LDYBD International Languages",
+     "name": "International Languages",
+     "code": "LBABD – LDYBD",
+     "grade": null,
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/classical-studies-intl-languages/courses/lbabd-ldybd",
+     "count": 46
+    },
+    {
+     "slug": "lbabo-ldybo",
+     "label": "LBABO – LDYBO International Languages",
+     "name": "International Languages",
+     "code": "LBABO – LDYBO",
+     "grade": null,
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/classical-studies-intl-languages/courses/lbabo-ldybo",
+     "count": 46
+    },
+    {
+     "slug": "lbacu-ldycu",
+     "label": "LBACU – LDYCU International Languages",
+     "name": "International Languages",
+     "code": "LBACU – LDYCU",
+     "grade": null,
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/classical-studies-intl-languages/courses/lbacu-ldycu",
+     "count": 46
+    },
+    {
+     "slug": "lbaco-ldyco",
+     "label": "LBACO – LDYCO International Languages",
+     "name": "International Languages",
+     "code": "LBACO – LDYCO",
+     "grade": null,
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/classical-studies-intl-languages/courses/lbaco-ldyco",
+     "count": 46
+    },
+    {
+     "slug": "lbadu-ldydu",
+     "label": "LBADU – LDYDU International Languages",
+     "name": "International Languages",
+     "code": "LBADU – LDYDU",
+     "grade": null,
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/classical-studies-intl-languages/courses/lbadu-ldydu",
+     "count": 46
+    },
+    {
+     "slug": "lbado-ldydo",
+     "label": "LBADO – LDYDO International Languages",
+     "name": "International Languages",
+     "code": "LBADO – LDYDO",
+     "grade": null,
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/classical-studies-intl-languages/courses/lbado-ldydo",
+     "count": 46
+    }
+   ]
+  },
+  {
+   "slug": "computer-studies",
+   "title": "Computer Studies",
+   "level": "secondary",
+   "year": null,
+   "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/computer-studies",
+   "courses": [
+    {
+     "slug": "icd2o",
+     "label": "ICD2O Digital Technology and Innovations in the Changing World",
+     "name": "Digital Technology and Innovations in the Changing World",
+     "code": "ICD2O",
+     "grade": "10",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/computer-studies/courses/icd2o",
+     "count": 49
+    },
+    {
+     "slug": "ics3u",
+     "label": "ICS3U Introduction to Computer Science",
+     "name": "Introduction to Computer Science",
+     "code": "ICS3U",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/computer-studies/courses/ics3u",
+     "count": 71
+    },
+    {
+     "slug": "ics3c",
+     "label": "ICS3C Introduction to Computer Programming",
+     "name": "Introduction to Computer Programming",
+     "code": "ICS3C",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/computer-studies/courses/ics3c",
+     "count": 66
+    },
+    {
+     "slug": "ics4u",
+     "label": "ICS4U Computer Science",
+     "name": "Computer Science",
+     "code": "ICS4U",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/computer-studies/courses/ics4u",
+     "count": 59
+    },
+    {
+     "slug": "ics4c",
+     "label": "ICS4C Computer Programming",
+     "name": "Computer Programming",
+     "code": "ICS4C",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/computer-studies/courses/ics4c",
+     "count": 59
+    }
+   ]
+  },
+  {
+   "slug": "cooperative-education",
+   "title": "Cooperative Education",
+   "level": "secondary",
+   "year": 2018,
+   "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/cooperative-education",
+   "courses": [
+    {
+     "slug": "coop-linked-to-related",
+     "label": "Cooperative Education Linked to a Related Course (or Courses)",
+     "name": "Cooperative Education Linked to a Related Course (or Courses)",
+     "code": null,
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/cooperative-education/courses/coop-linked-to-related",
+     "count": 16
+    },
+    {
+     "slug": "dco3o",
+     "label": "DCO3O Creating Opportunities through Co-op",
+     "name": "Creating Opportunities through Co-op",
+     "code": "DCO3O",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/cooperative-education/courses/dco3o",
+     "count": 32
+    }
+   ]
+  },
+  {
+   "slug": "secondary-english",
+   "title": "English",
+   "level": "secondary",
+   "year": null,
+   "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-english",
+   "courses": [
+    {
+     "slug": "enl1w",
+     "label": "ENL1W English",
+     "name": "English",
+     "code": "ENL1W",
+     "grade": "9",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-english/courses/enl1w",
+     "count": 71
+    },
+    {
+     "slug": "eng2d",
+     "label": "ENG2D English",
+     "name": "English",
+     "code": "ENG2D",
+     "grade": "10",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-english/courses/eng2d",
+     "count": 85
+    },
+    {
+     "slug": "eng2p",
+     "label": "ENG2P English",
+     "name": "English",
+     "code": "ENG2P",
+     "grade": "10",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-english/courses/eng2p",
+     "count": 85
+    },
+    {
+     "slug": "els2o",
+     "label": "ELS2O Literacy Skills: Reading and Writing",
+     "name": "Literacy Skills: Reading and Writing",
+     "code": "ELS2O",
+     "grade": "10",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-english/courses/els2o",
+     "count": 49
+    },
+    {
+     "slug": "eng3u",
+     "label": "ENG3U English",
+     "name": "English",
+     "code": "ENG3U",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-english/courses/eng3u",
+     "count": 85
+    },
+    {
+     "slug": "eng3c",
+     "label": "ENG3C English",
+     "name": "English",
+     "code": "ENG3C",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-english/courses/eng3c",
+     "count": 85
+    },
+    {
+     "slug": "eng3e",
+     "label": "ENG3E English",
+     "name": "English",
+     "code": "ENG3E",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-english/courses/eng3e",
+     "count": 85
+    },
+    {
+     "slug": "eng4u",
+     "label": "ENG4U English",
+     "name": "English",
+     "code": "ENG4U",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-english/courses/eng4u",
+     "count": 85
+    },
+    {
+     "slug": "eng4c",
+     "label": "ENG4C English",
+     "name": "English",
+     "code": "ENG4C",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-english/courses/eng4c",
+     "count": 85
+    },
+    {
+     "slug": "eng4e",
+     "label": "ENG4E English",
+     "name": "English",
+     "code": "ENG4E",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-english/courses/eng4e",
+     "count": 85
+    },
+    {
+     "slug": "ems3o",
+     "label": "EMS3O Media Studies",
+     "name": "Media Studies",
+     "code": "EMS3O",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-english/courses/ems3o",
+     "count": 35
+    },
+    {
+     "slug": "ewc4u",
+     "label": "EWC4U The Writer’s Craft",
+     "name": "The Writer’s Craft",
+     "code": "EWC4U",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-english/courses/ewc4u",
+     "count": 26
+    },
+    {
+     "slug": "eps3o",
+     "label": "EPS3O Presentation and Speaking Skills",
+     "name": "Presentation and Speaking Skills",
+     "code": "EPS3O",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-english/courses/eps3o",
+     "count": 28
+    },
+    {
+     "slug": "ewc4c",
+     "label": "EWC4C The Writer’s Craft",
+     "name": "The Writer’s Craft",
+     "code": "EWC4C",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-english/courses/ewc4c",
+     "count": 26
+    },
+    {
+     "slug": "ets4c",
+     "label": "ETS4C Studies in Literature",
+     "name": "Studies in Literature",
+     "code": "ETS4C",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-english/courses/ets4c",
+     "count": 25
+    },
+    {
+     "slug": "ets4u",
+     "label": "ETS4U Studies in Literature",
+     "name": "Studies in Literature",
+     "code": "ETS4U",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-english/courses/ets4u",
+     "count": 25
+    },
+    {
+     "slug": "ebt4o",
+     "label": "EBT4O Business and Technological Communication",
+     "name": "Business and Technological Communication",
+     "code": "EBT4O",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-english/courses/ebt4o",
+     "count": 22
+    },
+    {
+     "slug": "etc3m",
+     "label": "ETC3M Canadian Literature",
+     "name": "Canadian Literature",
+     "code": "ETC3M",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-english/courses/etc3m",
+     "count": 25
+    },
+    {
+     "slug": "olc4o",
+     "label": "OLC4O Ontario Secondary School Literacy Course",
+     "name": "Ontario Secondary School Literacy Course",
+     "code": "OLC4O",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-english/courses/olc4o",
+     "count": 65
+    }
+   ]
+  },
+  {
+   "slug": "sec-esl-eld",
+   "title": "English As a Second Language and English Literacy Development",
+   "level": "secondary",
+   "year": 2007,
+   "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/sec-esl-eld",
+   "courses": [
+    {
+     "slug": "eslao",
+     "label": "ESLAO English as a Second Language ESL Level 1",
+     "name": "English as a Second Language ESL Level 1",
+     "code": "ESLAO",
+     "grade": null,
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/sec-esl-eld/courses/eslao",
+     "count": 62
+    },
+    {
+     "slug": "eslbo",
+     "label": "ESLBO English as a Second Language ESL Level 2",
+     "name": "English as a Second Language ESL Level 2",
+     "code": "ESLBO",
+     "grade": null,
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/sec-esl-eld/courses/eslbo",
+     "count": 62
+    },
+    {
+     "slug": "eslco",
+     "label": "ESLCO English as a Second Language ESL Level 3",
+     "name": "English as a Second Language ESL Level 3",
+     "code": "ESLCO",
+     "grade": null,
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/sec-esl-eld/courses/eslco",
+     "count": 62
+    },
+    {
+     "slug": "esldo",
+     "label": "ESLDO English as a Second Language ESL Level 4",
+     "name": "English as a Second Language ESL Level 4",
+     "code": "ESLDO",
+     "grade": null,
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/sec-esl-eld/courses/esldo",
+     "count": 62
+    },
+    {
+     "slug": "esleo",
+     "label": "ESLEO English as a Second Language ESL Level 5",
+     "name": "English as a Second Language ESL Level 5",
+     "code": "ESLEO",
+     "grade": null,
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/sec-esl-eld/courses/esleo",
+     "count": 62
+    },
+    {
+     "slug": "eldao",
+     "label": "ELDAO English Literacy Development ELD Level 1",
+     "name": "English Literacy Development ELD Level 1",
+     "code": "ELDAO",
+     "grade": null,
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/sec-esl-eld/courses/eldao",
+     "count": 62
+    },
+    {
+     "slug": "eldbo",
+     "label": "ELDBO English Literacy Development ELD Level 2",
+     "name": "English Literacy Development ELD Level 2",
+     "code": "ELDBO",
+     "grade": null,
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/sec-esl-eld/courses/eldbo",
+     "count": 62
+    },
+    {
+     "slug": "eldco",
+     "label": "ELDCO English Literacy Development ELD Level 3",
+     "name": "English Literacy Development ELD Level 3",
+     "code": "ELDCO",
+     "grade": null,
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/sec-esl-eld/courses/eldco",
+     "count": 62
+    },
+    {
+     "slug": "elddo",
+     "label": "ELDDO English Literacy Development ELD Level 4",
+     "name": "English Literacy Development ELD Level 4",
+     "code": "ELDDO",
+     "grade": null,
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/sec-esl-eld/courses/elddo",
+     "count": 62
+    },
+    {
+     "slug": "eldeo",
+     "label": "ELDEO English Literacy Development ELD Level 5",
+     "name": "English Literacy Development ELD Level 5",
+     "code": "ELDEO",
+     "grade": null,
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/sec-esl-eld/courses/eldeo",
+     "count": 62
+    }
+   ]
+  },
+  {
+   "slug": "secondary-first-nations-metis-and-inuit-studies",
+   "title": "First Nations, Métis, and Inuit Studies",
+   "level": "secondary",
+   "year": 2019,
+   "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-first-nations-metis-and-inuit-studies",
+   "courses": [
+    {
+     "slug": "nac1o",
+     "label": "NAC1O Expressions of First Nations, Métis, and Inuit Cultures",
+     "name": "Expressions of First Nations, Métis, and Inuit Cultures",
+     "code": "NAC1O",
+     "grade": "9",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-first-nations-metis-and-inuit-studies/courses/nac1o",
+     "count": 63
+    },
+    {
+     "slug": "nac2o",
+     "label": "NAC2O First Nations, Métis, and Inuit in Canada",
+     "name": "First Nations, Métis, and Inuit in Canada",
+     "code": "NAC2O",
+     "grade": "10",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-first-nations-metis-and-inuit-studies/courses/nac2o",
+     "count": 89
+    },
+    {
+     "slug": "nda3m",
+     "label": "NDA3M Contemporary First Nations, Métis, and Inuit Issues and Perspectives",
+     "name": "Contemporary First Nations, Métis, and Inuit Issues and Perspectives",
+     "code": "NDA3M",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-first-nations-metis-and-inuit-studies/courses/nda3m",
+     "count": 66
+    },
+    {
+     "slug": "nbe3u",
+     "label": "NBE3U English: Understanding Contemporary First Nations, Métis, and Inuit  Voices",
+     "name": "English: Understanding Contemporary First Nations, Métis, and Inuit  Voices",
+     "code": "NBE3U",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-first-nations-metis-and-inuit-studies/courses/nbe3u",
+     "count": 117
+    },
+    {
+     "slug": "nbe3c",
+     "label": "NBE3C English: Understanding Contemporary First Nations, Métis, and Inuit Voices",
+     "name": "English: Understanding Contemporary First Nations, Métis, and Inuit Voices",
+     "code": "NBE3C",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-first-nations-metis-and-inuit-studies/courses/nbe3c",
+     "count": 117
+    },
+    {
+     "slug": "nbe3e",
+     "label": "NBE3E English: Understanding Contemporary First Nations, Métis, and Inuit Voices",
+     "name": "English: Understanding Contemporary First Nations, Métis, and Inuit Voices",
+     "code": "NBE3E",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-first-nations-metis-and-inuit-studies/courses/nbe3e",
+     "count": 117
+    },
+    {
+     "slug": "nbv3c",
+     "label": "NBV3C World Views and Aspirations of First Nations, Métis, and Inuit Communities in Canada",
+     "name": "World Views and Aspirations of First Nations, Métis, and Inuit Communities in Canada",
+     "code": "NBV3C",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-first-nations-metis-and-inuit-studies/courses/nbv3c",
+     "count": 56
+    },
+    {
+     "slug": "nbv3e",
+     "label": "NBV3E World Views and Aspirations of First Nations, Métis, and Inuit Communities in Canada",
+     "name": "World Views and Aspirations of First Nations, Métis, and Inuit Communities in Canada",
+     "code": "NBV3E",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-first-nations-metis-and-inuit-studies/courses/nbv3e",
+     "count": 56
+    },
+    {
+     "slug": "ndw4m",
+     "label": "NDW4M Contemporary Indigenous Issues and Perspectives in a Global Context",
+     "name": "Contemporary Indigenous Issues and Perspectives in a Global Context",
+     "code": "NDW4M",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-first-nations-metis-and-inuit-studies/courses/ndw4m",
+     "count": 57
+    },
+    {
+     "slug": "ndg4m",
+     "label": "NDG4M First Nations, Métis, and Inuit Governance in Canada",
+     "name": "First Nations, Métis, and Inuit Governance in Canada",
+     "code": "NDG4M",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-first-nations-metis-and-inuit-studies/courses/ndg4m",
+     "count": 68
+    }
+   ]
+  },
+  {
+   "slug": "secondary-fsl",
+   "title": "French as a Second Language",
+   "level": "secondary",
+   "year": 2014,
+   "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-fsl",
+   "courses": [
+    {
+     "slug": "fsf1d",
+     "label": "FSF1D Core French",
+     "name": "Core French",
+     "code": "FSF1D",
+     "grade": "9",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-fsl/courses/fsf1d",
+     "count": 46
+    },
+    {
+     "slug": "fsf1o",
+     "label": "FSF1O Core French",
+     "name": "Core French",
+     "code": "FSF1O",
+     "grade": "9",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-fsl/courses/fsf1o",
+     "count": 46
+    },
+    {
+     "slug": "fsf2d",
+     "label": "FSF2D Core French",
+     "name": "Core French",
+     "code": "FSF2D",
+     "grade": "10",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-fsl/courses/fsf2d",
+     "count": 46
+    },
+    {
+     "slug": "fsf2p",
+     "label": "FSF2P Core French",
+     "name": "Core French",
+     "code": "FSF2P",
+     "grade": "10",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-fsl/courses/fsf2p",
+     "count": 46
+    },
+    {
+     "slug": "fsf2o",
+     "label": "FSF2O Core French",
+     "name": "Core French",
+     "code": "FSF2O",
+     "grade": "10",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-fsl/courses/fsf2o",
+     "count": 46
+    },
+    {
+     "slug": "fsf3u",
+     "label": "FSF3U Core French",
+     "name": "Core French",
+     "code": "FSF3U",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-fsl/courses/fsf3u",
+     "count": 46
+    },
+    {
+     "slug": "fsf3o",
+     "label": "FSF3O Core French",
+     "name": "Core French",
+     "code": "FSF3O",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-fsl/courses/fsf3o",
+     "count": 46
+    },
+    {
+     "slug": "fsf4u",
+     "label": "FSF4U Core French",
+     "name": "Core French",
+     "code": "FSF4U",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-fsl/courses/fsf4u",
+     "count": 45
+    },
+    {
+     "slug": "fsf4o",
+     "label": "FSF4O Core French",
+     "name": "Core French",
+     "code": "FSF4O",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-fsl/courses/fsf4o",
+     "count": 45
+    },
+    {
+     "slug": "fef1d",
+     "label": "FEF1D Extended French",
+     "name": "Extended French",
+     "code": "FEF1D",
+     "grade": "9",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-fsl/courses/fef1d",
+     "count": 50
+    },
+    {
+     "slug": "fef2d",
+     "label": "FEF2D Extended French",
+     "name": "Extended French",
+     "code": "FEF2D",
+     "grade": "10",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-fsl/courses/fef2d",
+     "count": 50
+    },
+    {
+     "slug": "fef3u",
+     "label": "FEF3U Extended French",
+     "name": "Extended French",
+     "code": "FEF3U",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-fsl/courses/fef3u",
+     "count": 50
+    },
+    {
+     "slug": "fef4u",
+     "label": "FEF4U Extended French",
+     "name": "Extended French",
+     "code": "FEF4U",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-fsl/courses/fef4u",
+     "count": 50
+    },
+    {
+     "slug": "fif1d",
+     "label": "FIF1D French Immersion",
+     "name": "French Immersion",
+     "code": "FIF1D",
+     "grade": "9",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-fsl/courses/fif1d",
+     "count": 50
+    },
+    {
+     "slug": "fif2d",
+     "label": "FIF2D French Immersion",
+     "name": "French Immersion",
+     "code": "FIF2D",
+     "grade": "10",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-fsl/courses/fif2d",
+     "count": 50
+    },
+    {
+     "slug": "fif2p",
+     "label": "FIF2P French Immersion",
+     "name": "French Immersion",
+     "code": "FIF2P",
+     "grade": "10",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-fsl/courses/fif2p",
+     "count": 50
+    },
+    {
+     "slug": "fif3u",
+     "label": "FIF3U French Immersion",
+     "name": "French Immersion",
+     "code": "FIF3U",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-fsl/courses/fif3u",
+     "count": 50
+    },
+    {
+     "slug": "fif3o",
+     "label": "FIF3O French Immersion",
+     "name": "French Immersion",
+     "code": "FIF3O",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-fsl/courses/fif3o",
+     "count": 50
+    },
+    {
+     "slug": "fif4u",
+     "label": "FIF4U French Immersion",
+     "name": "French Immersion",
+     "code": "FIF4U",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-fsl/courses/fif4u",
+     "count": 50
+    },
+    {
+     "slug": "fif4o",
+     "label": "FIF4O French Immersion",
+     "name": "French Immersion",
+     "code": "FIF4O",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-fsl/courses/fif4o",
+     "count": 50
+    }
+   ]
+  },
+  {
+   "slug": "secondary-guidance-and-career-education",
+   "title": "Guidance and Career Education",
+   "level": "secondary",
+   "year": null,
+   "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-guidance-and-career-education",
+   "courses": [
+    {
+     "slug": "glc2o",
+     "label": "GLC2O Career Studies",
+     "name": "Career Studies",
+     "code": "GLC2O",
+     "grade": "10",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-guidance-and-career-education/courses/glc2o",
+     "count": 27
+    },
+    {
+     "slug": "gls1o",
+     "label": "GLS1O Learning Strategies 1: Skills for Success in Secondary School",
+     "name": "Learning Strategies 1: Skills for Success in Secondary School",
+     "code": "GLS1O",
+     "grade": "9",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-guidance-and-career-education/courses/gls1o",
+     "count": 57
+    },
+    {
+     "slug": "gld2o",
+     "label": "GLD2O Discovering the Workplace",
+     "name": "Discovering the Workplace",
+     "code": "GLD2O",
+     "grade": "10",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-guidance-and-career-education/courses/gld2o",
+     "count": 72
+    },
+    {
+     "slug": "gwl3o",
+     "label": "GWL3O Designing Your Future",
+     "name": "Designing Your Future",
+     "code": "GWL3O",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-guidance-and-career-education/courses/gwl3o",
+     "count": 70
+    },
+    {
+     "slug": "gpp3o",
+     "label": "GPP3O Leadership and Peer Support",
+     "name": "Leadership and Peer Support",
+     "code": "GPP3O",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-guidance-and-career-education/courses/gpp3o",
+     "count": 52
+    },
+    {
+     "slug": "gls4o",
+     "label": "GLS4O Advanced Learning Strategies: Skills for Success After Secondary School",
+     "name": "Advanced Learning Strategies: Skills for Success After Secondary School",
+     "code": "GLS4O",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-guidance-and-career-education/courses/gls4o",
+     "count": 62
+    },
+    {
+     "slug": "gln4o",
+     "label": "GLN4O Navigating the Workplace",
+     "name": "Navigating the Workplace",
+     "code": "GLN4O",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-guidance-and-career-education/courses/gln4o",
+     "count": 70
+    }
+   ]
+  },
+  {
+   "slug": "secondary-hpe",
+   "title": "Health and Physical Education",
+   "level": "secondary",
+   "year": 2015,
+   "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-hpe",
+   "courses": [
+    {
+     "slug": "ppl1o",
+     "label": "PPL1O Healthy Active Living Education",
+     "name": "Healthy Active Living Education",
+     "code": "PPL1O",
+     "grade": "9",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-hpe/courses/ppl1o",
+     "count": 43
+    },
+    {
+     "slug": "ppl2o",
+     "label": "PPL2O Healthy Active Living Education",
+     "name": "Healthy Active Living Education",
+     "code": "PPL2O",
+     "grade": "10",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-hpe/courses/ppl2o",
+     "count": 42
+    },
+    {
+     "slug": "ppl3o",
+     "label": "PPL3O Healthy Active Living Education",
+     "name": "Healthy Active Living Education",
+     "code": "PPL3O",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-hpe/courses/ppl3o",
+     "count": 42
+    },
+    {
+     "slug": "ppl4o",
+     "label": "PPL4O Healthy Active Living Education",
+     "name": "Healthy Active Living Education",
+     "code": "PPL4O",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-hpe/courses/ppl4o",
+     "count": 42
+    },
+    {
+     "slug": "ppz3c",
+     "label": "PPZ3C Health for Life",
+     "name": "Health for Life",
+     "code": "PPZ3C",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-hpe/courses/ppz3c",
+     "count": 36
+    },
+    {
+     "slug": "psk4u",
+     "label": "PSK4U Introductory Kinesiology",
+     "name": "Introductory Kinesiology",
+     "code": "PSK4U",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-hpe/courses/psk4u",
+     "count": 31
+    },
+    {
+     "slug": "plf4m",
+     "label": "PLF4M Recreation and Healthy Active Living Leadership",
+     "name": "Recreation and Healthy Active Living Leadership",
+     "code": "PLF4M",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-hpe/courses/plf4m",
+     "count": 40
+    }
+   ]
+  },
+  {
+   "slug": "interdisciplinary-studies",
+   "title": "Interdisciplinary Studies",
+   "level": "secondary",
+   "year": 2002,
+   "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/interdisciplinary-studies",
+   "courses": [
+    {
+     "slug": "idc3o-idp3o",
+     "label": "IDC3O/IDP3O Interdisciplinary Studies",
+     "name": "Interdisciplinary Studies",
+     "code": "IDC3O/IDP3O",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/interdisciplinary-studies/courses/idc3o-idp3o",
+     "count": 61
+    },
+    {
+     "slug": "idc4u-idp4u",
+     "label": "IDC4U/IDP4U Interdisciplinary Studies",
+     "name": "Interdisciplinary Studies",
+     "code": "IDC4U/IDP4U",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/interdisciplinary-studies/courses/idc4u-idp4u",
+     "count": 62
+    },
+    {
+     "slug": "idc4o-idp4o",
+     "label": "IDC4O/IDP4O Interdisciplinary Studies",
+     "name": "Interdisciplinary Studies",
+     "code": "IDC4O/IDP4O",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/interdisciplinary-studies/courses/idc4o-idp4o",
+     "count": 62
+    }
+   ]
+  },
+  {
+   "slug": "secondary-mathematics",
+   "title": "Mathematics",
+   "level": "secondary",
+   "year": null,
+   "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-mathematics",
+   "courses": [
+    {
+     "slug": "mth1w",
+     "label": "MTH1W Mathematics",
+     "name": "Mathematics",
+     "code": "MTH1W",
+     "grade": "9",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-mathematics/courses/mth1w",
+     "count": 57
+    },
+    {
+     "slug": "mpm2d-pdf",
+     "label": "MPM2D Principles of Mathematics",
+     "name": "Principles of Mathematics",
+     "code": "MPM2D",
+     "grade": "10",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-mathematics/courses/mpm2d-pdf",
+     "count": 0
+    },
+    {
+     "slug": "mfm2p-pdf",
+     "label": "MFM2P Foundations of Mathematics",
+     "name": "Foundations of Mathematics",
+     "code": "MFM2P",
+     "grade": "10",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-mathematics/courses/mfm2p-pdf",
+     "count": 0
+    },
+    {
+     "slug": "mcr3u-pdf",
+     "label": "MCR3U Functions",
+     "name": "Functions",
+     "code": "MCR3U",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-mathematics/courses/mcr3u-pdf",
+     "count": 0
+    },
+    {
+     "slug": "mcf3m-pdf",
+     "label": "MCF3M Functions and Applications",
+     "name": "Functions and Applications",
+     "code": "MCF3M",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-mathematics/courses/mcf3m-pdf",
+     "count": 0
+    },
+    {
+     "slug": "mbf3c-pdf",
+     "label": "MBF3C Foundations for College Mathematics",
+     "name": "Foundations for College Mathematics",
+     "code": "MBF3C",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-mathematics/courses/mbf3c-pdf",
+     "count": 0
+    },
+    {
+     "slug": "mel3e-pdf",
+     "label": "MEL3E Mathematics for Work and Everyday Life",
+     "name": "Mathematics for Work and Everyday Life",
+     "code": "MEL3E",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-mathematics/courses/mel3e-pdf",
+     "count": 0
+    },
+    {
+     "slug": "mhf4u-pdf",
+     "label": "MHF4U Advanced Functions",
+     "name": "Advanced Functions",
+     "code": "MHF4U",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-mathematics/courses/mhf4u-pdf",
+     "count": 0
+    },
+    {
+     "slug": "mcv4u-pdf",
+     "label": "MCV4U Calculus and Vectors",
+     "name": "Calculus and Vectors",
+     "code": "MCV4U",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-mathematics/courses/mcv4u-pdf",
+     "count": 0
+    },
+    {
+     "slug": "mct4c-pdf",
+     "label": "MCT4C Mathematics for College Technology",
+     "name": "Mathematics for College Technology",
+     "code": "MCT4C",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-mathematics/courses/mct4c-pdf",
+     "count": 0
+    },
+    {
+     "slug": "map4c-pdf",
+     "label": "MAP4C Foundations for College Mathematics",
+     "name": "Foundations for College Mathematics",
+     "code": "MAP4C",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-mathematics/courses/map4c-pdf",
+     "count": 0
+    },
+    {
+     "slug": "mel4e-pdf",
+     "label": "MEL4E Mathematics for Work and Everyday Life",
+     "name": "Mathematics for Work and Everyday Life",
+     "code": "MEL4E",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-mathematics/courses/mel4e-pdf",
+     "count": 0
+    }
+   ]
+  },
+  {
+   "slug": "secondary-indigenous-languages",
+   "title": "Native Languages",
+   "level": "secondary",
+   "year": null,
+   "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-indigenous-languages",
+   "courses": [
+    {
+     "slug": "lnaao-lnoao",
+     "label": "LNAAO – LNOAO Native Languages (NL1)",
+     "name": "Native Languages (NL1)",
+     "code": "LNAAO – LNOAO",
+     "grade": null,
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-indigenous-languages/courses/lnaao-lnoao",
+     "count": 46
+    },
+    {
+     "slug": "lnabo-lnobo",
+     "label": "LNABO – LNOBO Native Languages (NL2)",
+     "name": "Native Languages (NL2)",
+     "code": "LNABO – LNOBO",
+     "grade": null,
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-indigenous-languages/courses/lnabo-lnobo",
+     "count": 47
+    },
+    {
+     "slug": "lnaco-lnoco",
+     "label": "LNACO – LNOCO Native Languages (NL3)",
+     "name": "Native Languages (NL3)",
+     "code": "LNACO – LNOCO",
+     "grade": null,
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-indigenous-languages/courses/lnaco-lnoco",
+     "count": 54
+    },
+    {
+     "slug": "lnado-lnodo",
+     "label": "LNADO – LNODO Native Languages (NL4)",
+     "name": "Native Languages (NL4)",
+     "code": "LNADO – LNODO",
+     "grade": null,
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-indigenous-languages/courses/lnado-lnodo",
+     "count": 33
+    },
+    {
+     "slug": "lnaeo-lnoeo",
+     "label": "LNAEO – LNOEO Native Languages (NL5)",
+     "name": "Native Languages (NL5)",
+     "code": "LNAEO – LNOEO",
+     "grade": null,
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-indigenous-languages/courses/lnaeo-lnoeo",
+     "count": 33
+    }
+   ]
+  },
+  {
+   "slug": "secondary-science",
+   "title": "Science",
+   "level": "secondary",
+   "year": null,
+   "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-science",
+   "courses": [
+    {
+     "slug": "snc1w",
+     "label": "SNC1W Science",
+     "name": "Science",
+     "code": "SNC1W",
+     "grade": "9",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-science/courses/snc1w",
+     "count": 60
+    },
+    {
+     "slug": "snc2p",
+     "label": "SNC2P Science",
+     "name": "Science",
+     "code": "SNC2P",
+     "grade": "10",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-science/courses/snc2p",
+     "count": 88
+    },
+    {
+     "slug": "snc2d",
+     "label": "SNC2D Science",
+     "name": "Science",
+     "code": "SNC2D",
+     "grade": "10",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-science/courses/snc2d",
+     "count": 95
+    },
+    {
+     "slug": "sch3u",
+     "label": "SCH3U Chemistry",
+     "name": "Chemistry",
+     "code": "SCH3U",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-science/courses/sch3u",
+     "count": 103
+    },
+    {
+     "slug": "sbi3u",
+     "label": "SBI3U Biology",
+     "name": "Biology",
+     "code": "SBI3U",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-science/courses/sbi3u",
+     "count": 84
+    },
+    {
+     "slug": "sbi3c",
+     "label": "SBI3C Biology",
+     "name": "Biology",
+     "code": "SBI3C",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-science/courses/sbi3c",
+     "count": 88
+    },
+    {
+     "slug": "sph3u",
+     "label": "SPH3U Physics",
+     "name": "Physics",
+     "code": "SPH3U",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-science/courses/sph3u",
+     "count": 117
+    },
+    {
+     "slug": "svn3e",
+     "label": "SVN3E Environmental Science",
+     "name": "Environmental Science",
+     "code": "SVN3E",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-science/courses/svn3e",
+     "count": 90
+    },
+    {
+     "slug": "svn3m",
+     "label": "SVN3M Environmental Science",
+     "name": "Environmental Science",
+     "code": "SVN3M",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-science/courses/svn3m",
+     "count": 92
+    },
+    {
+     "slug": "snc4m",
+     "label": "SNC4M Science",
+     "name": "Science",
+     "code": "SNC4M",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-science/courses/snc4m",
+     "count": 90
+    },
+    {
+     "slug": "snc4e",
+     "label": "SNC4E Science",
+     "name": "Science",
+     "code": "SNC4E",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-science/courses/snc4e",
+     "count": 94
+    },
+    {
+     "slug": "sch4c",
+     "label": "SCH4C Chemistry",
+     "name": "Chemistry",
+     "code": "SCH4C",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-science/courses/sch4c",
+     "count": 98
+    },
+    {
+     "slug": "sch4u",
+     "label": "SCH4U Chemistry",
+     "name": "Chemistry",
+     "code": "SCH4U",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-science/courses/sch4u",
+     "count": 102
+    },
+    {
+     "slug": "sbi4u",
+     "label": "SBI4U Biology",
+     "name": "Biology",
+     "code": "SBI4U",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-science/courses/sbi4u",
+     "count": 86
+    },
+    {
+     "slug": "sph4u",
+     "label": "SPH4U Physics",
+     "name": "Physics",
+     "code": "SPH4U",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-science/courses/sph4u",
+     "count": 88
+    },
+    {
+     "slug": "sph4c",
+     "label": "SPH4C Physics",
+     "name": "Physics",
+     "code": "SPH4C",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-science/courses/sph4c",
+     "count": 108
+    },
+    {
+     "slug": "ses4u",
+     "label": "SES4U Earth and Space Science",
+     "name": "Earth and Space Science",
+     "code": "SES4U",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-science/courses/ses4u",
+     "count": 115
+    }
+   ]
+  },
+  {
+   "slug": "social-sciences-humanities",
+   "title": "Social Sciences and Humanities",
+   "level": "secondary",
+   "year": 2013,
+   "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/social-sciences-humanities",
+   "courses": [
+    {
+     "slug": "hsg3m",
+     "label": "HSG3M Gender Studies",
+     "name": "Gender Studies",
+     "code": "HSG3M",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/social-sciences-humanities/courses/hsg3m",
+     "count": 63
+    },
+    {
+     "slug": "hse3e",
+     "label": "HSE3E Equity, Diversity, and Social Justice",
+     "name": "Equity, Diversity, and Social Justice",
+     "code": "HSE3E",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/social-sciences-humanities/courses/hse3e",
+     "count": 62
+    },
+    {
+     "slug": "hse4m",
+     "label": "HSE4M Equity and Social Justice: From Theory to Practice",
+     "name": "Equity and Social Justice: From Theory to Practice",
+     "code": "HSE4M",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/social-sciences-humanities/courses/hse4m",
+     "count": 63
+    },
+    {
+     "slug": "hsc4m",
+     "label": "HSC4M World Cultures",
+     "name": "World Cultures",
+     "code": "HSC4M",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/social-sciences-humanities/courses/hsc4m",
+     "count": 66
+    },
+    {
+     "slug": "hif1o",
+     "label": "HIF1O Exploring Family Studies",
+     "name": "Exploring Family Studies",
+     "code": "HIF1O",
+     "grade": "9",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/social-sciences-humanities/courses/hif1o",
+     "count": 58
+    },
+    {
+     "slug": "hnl2o",
+     "label": "HNL2O Clothing",
+     "name": "Clothing",
+     "code": "HNL2O",
+     "grade": "10",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/social-sciences-humanities/courses/hnl2o",
+     "count": 50
+    },
+    {
+     "slug": "hnc3c",
+     "label": "HNC3C Understanding Fashion",
+     "name": "Understanding Fashion",
+     "code": "HNC3C",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/social-sciences-humanities/courses/hnc3c",
+     "count": 55
+    },
+    {
+     "slug": "hls3o",
+     "label": "HLS3O Housing and Home Design",
+     "name": "Housing and Home Design",
+     "code": "HLS3O",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/social-sciences-humanities/courses/hls3o",
+     "count": 66
+    },
+    {
+     "slug": "hnb4m",
+     "label": "HNB4M The World of Fashion",
+     "name": "The World of Fashion",
+     "code": "HNB4M",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/social-sciences-humanities/courses/hnb4m",
+     "count": 56
+    },
+    {
+     "slug": "hfn1o",
+     "label": "HFN1O Food and Nutrition",
+     "name": "Food and Nutrition",
+     "code": "HFN1O",
+     "grade": "9",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/social-sciences-humanities/courses/hfn1o",
+     "count": 89
+    },
+    {
+     "slug": "hfc3m",
+     "label": "HFC3M Food and Culture",
+     "name": "Food and Culture",
+     "code": "HFC3M",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/social-sciences-humanities/courses/hfc3m",
+     "count": 74
+    },
+    {
+     "slug": "hfc3e",
+     "label": "HFC3E Food and Culture",
+     "name": "Food and Culture",
+     "code": "HFC3E",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/social-sciences-humanities/courses/hfc3e",
+     "count": 74
+    },
+    {
+     "slug": "hfa4u",
+     "label": "HFA4U Nutrition and Health",
+     "name": "Nutrition and Health",
+     "code": "HFA4U",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/social-sciences-humanities/courses/hfa4u",
+     "count": 92
+    },
+    {
+     "slug": "hfa4c",
+     "label": "HFA4C Nutrition and Health",
+     "name": "Nutrition and Health",
+     "code": "HFA4C",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/social-sciences-humanities/courses/hfa4c",
+     "count": 92
+    },
+    {
+     "slug": "hfl4e",
+     "label": "HFL4E Food and Healthy Living",
+     "name": "Food and Healthy Living",
+     "code": "HFL4E",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/social-sciences-humanities/courses/hfl4e",
+     "count": 91
+    },
+    {
+     "slug": "hhd3o",
+     "label": "HHD3O Dynamics of Human Relationships",
+     "name": "Dynamics of Human Relationships",
+     "code": "HHD3O",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/social-sciences-humanities/courses/hhd3o",
+     "count": 92
+    },
+    {
+     "slug": "hhs4u",
+     "label": "HHS4U Families in Canada",
+     "name": "Families in Canada",
+     "code": "HHS4U",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/social-sciences-humanities/courses/hhs4u",
+     "count": 60
+    },
+    {
+     "slug": "hhs4c",
+     "label": "HHS4C Families in Canada",
+     "name": "Families in Canada",
+     "code": "HHS4C",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/social-sciences-humanities/courses/hhs4c",
+     "count": 60
+    },
+    {
+     "slug": "hhg4m",
+     "label": "HHG4M Human Development throughout the Lifespan",
+     "name": "Human Development throughout the Lifespan",
+     "code": "HHG4M",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/social-sciences-humanities/courses/hhg4m",
+     "count": 69
+    },
+    {
+     "slug": "hip4o",
+     "label": "HIP4O Personal Life Management",
+     "name": "Personal Life Management",
+     "code": "HIP4O",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/social-sciences-humanities/courses/hip4o",
+     "count": 86
+    },
+    {
+     "slug": "hpw3c",
+     "label": "HPW3C Working with Infants and Young Children",
+     "name": "Working with Infants and Young Children",
+     "code": "HPW3C",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/social-sciences-humanities/courses/hpw3c",
+     "count": 83
+    },
+    {
+     "slug": "hpc3o",
+     "label": "HPC3O Raising Healthy Children",
+     "name": "Raising Healthy Children",
+     "code": "HPC3O",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/social-sciences-humanities/courses/hpc3o",
+     "count": 89
+    },
+    {
+     "slug": "hpd4c",
+     "label": "HPD4C Working with School-Age Children and Adolescents",
+     "name": "Working with School-Age Children and Adolescents",
+     "code": "HPD4C",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/social-sciences-humanities/courses/hpd4c",
+     "count": 79
+    },
+    {
+     "slug": "hsp3u",
+     "label": "HSP3U Introduction to Anthropology, Psychology, and Sociology",
+     "name": "Introduction to Anthropology, Psychology, and Sociology",
+     "code": "HSP3U",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/social-sciences-humanities/courses/hsp3u",
+     "count": 56
+    },
+    {
+     "slug": "hsp3c",
+     "label": "HSP3C Introduction to Anthropology, Psychology, and Sociology",
+     "name": "Introduction to Anthropology, Psychology, and Sociology",
+     "code": "HSP3C",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/social-sciences-humanities/courses/hsp3c",
+     "count": 56
+    },
+    {
+     "slug": "hsb4u",
+     "label": "HSB4U Challenge and Change in Society",
+     "name": "Challenge and Change in Society",
+     "code": "HSB4U",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/social-sciences-humanities/courses/hsb4u",
+     "count": 62
+    },
+    {
+     "slug": "hzb3m",
+     "label": "HZB3M Philosophy: The Big Questions",
+     "name": "Philosophy: The Big Questions",
+     "code": "HZB3M",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/social-sciences-humanities/courses/hzb3m",
+     "count": 48
+    },
+    {
+     "slug": "hzt4u",
+     "label": "HZT4U Philosophy: Questions and Theories",
+     "name": "Philosophy: Questions and Theories",
+     "code": "HZT4U",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/social-sciences-humanities/courses/hzt4u",
+     "count": 125
+    },
+    {
+     "slug": "hrt3m",
+     "label": "HRT3M World Religions and Belief Traditions: Perspectives, Issues, and Challenges",
+     "name": "World Religions and Belief Traditions: Perspectives, Issues, and Challenges",
+     "code": "HRT3M",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/social-sciences-humanities/courses/hrt3m",
+     "count": 89
+    },
+    {
+     "slug": "hrf3o",
+     "label": "HRF3O World Religions and Belief Traditions in Daily Life",
+     "name": "World Religions and Belief Traditions in Daily Life",
+     "code": "HRF3O",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/social-sciences-humanities/courses/hrf3o",
+     "count": 79
+    }
+   ]
+  },
+  {
+   "slug": "technological-education",
+   "title": "Technological Education",
+   "level": "secondary",
+   "year": null,
+   "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/technological-education",
+   "courses": [
+    {
+     "slug": "tas1o",
+     "label": "TAS1O Technology and the Skilled Trades",
+     "name": "Technology and the Skilled Trades",
+     "code": "TAS1O",
+     "grade": "9",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/technological-education/courses/tas1o",
+     "count": 42
+    },
+    {
+     "slug": "tas2o",
+     "label": "TAS2O Technology and the Skilled Trades",
+     "name": "Technology and the Skilled Trades",
+     "code": "TAS2O",
+     "grade": "10",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/technological-education/courses/tas2o",
+     "count": 43
+    },
+    {
+     "slug": "tgj3m",
+     "label": "TGJ3M Communications Technology",
+     "name": "Communications Technology",
+     "code": "TGJ3M",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/technological-education/courses/tgj3m",
+     "count": 0
+    },
+    {
+     "slug": "tgj3o",
+     "label": "TGJ3O Communications Technology: Broadcast and Print Production",
+     "name": "Communications Technology: Broadcast and Print Production",
+     "code": "TGJ3O",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/technological-education/courses/tgj3o",
+     "count": 0
+    },
+    {
+     "slug": "tgj4m",
+     "label": "TGJ4M Communications Technology",
+     "name": "Communications Technology",
+     "code": "TGJ4M",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/technological-education/courses/tgj4m",
+     "count": 0
+    },
+    {
+     "slug": "tgj4o",
+     "label": "TGJ4O Communications Technology: Digital Imagery and Web Design",
+     "name": "Communications Technology: Digital Imagery and Web Design",
+     "code": "TGJ4O",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/technological-education/courses/tgj4o",
+     "count": 0
+    },
+    {
+     "slug": "tej3m",
+     "label": "TEJ3M Computer Engineering Technology",
+     "name": "Computer Engineering Technology",
+     "code": "TEJ3M",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/technological-education/courses/tej3m",
+     "count": 0
+    },
+    {
+     "slug": "tej3e",
+     "label": "TEJ3E Computer Technology",
+     "name": "Computer Technology",
+     "code": "TEJ3E",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/technological-education/courses/tej3e",
+     "count": 0
+    },
+    {
+     "slug": "tej4m",
+     "label": "TEJ4M Computer Engineering Technology",
+     "name": "Computer Engineering Technology",
+     "code": "TEJ4M",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/technological-education/courses/tej4m",
+     "count": 0
+    },
+    {
+     "slug": "tej4e",
+     "label": "TEJ4E Computer Technology",
+     "name": "Computer Technology",
+     "code": "TEJ4E",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/technological-education/courses/tej4e",
+     "count": 0
+    },
+    {
+     "slug": "tcj3c",
+     "label": "TCJ3C Construction Engineering Technology",
+     "name": "Construction Engineering Technology",
+     "code": "TCJ3C",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/technological-education/courses/tcj3c",
+     "count": 0
+    },
+    {
+     "slug": "tcj3e",
+     "label": "TCJ3E Construction Technology",
+     "name": "Construction Technology",
+     "code": "TCJ3E",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/technological-education/courses/tcj3e",
+     "count": 0
+    },
+    {
+     "slug": "twj3e",
+     "label": "TWJ3E Custom Woodworking",
+     "name": "Custom Woodworking",
+     "code": "TWJ3E",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/technological-education/courses/twj3e",
+     "count": 0
+    },
+    {
+     "slug": "tjc4c",
+     "label": "TCJ4C Construction Engineering Technology",
+     "name": "Construction Engineering Technology",
+     "code": "TCJ4C",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/technological-education/courses/tjc4c",
+     "count": 0
+    },
+    {
+     "slug": "tjc4e",
+     "label": "TCJ4E Construction Technology",
+     "name": "Construction Technology",
+     "code": "TCJ4E",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/technological-education/courses/tjc4e",
+     "count": 0
+    },
+    {
+     "slug": "twj4e",
+     "label": "TWJ4E Custom Woodworking",
+     "name": "Custom Woodworking",
+     "code": "TWJ4E",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/technological-education/courses/twj4e",
+     "count": 0
+    },
+    {
+     "slug": "thj3m",
+     "label": "THJ3M Green Industries",
+     "name": "Green Industries",
+     "code": "THJ3M",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/technological-education/courses/thj3m",
+     "count": 0
+    },
+    {
+     "slug": "thj3e",
+     "label": "THJ3E Green Industries",
+     "name": "Green Industries",
+     "code": "THJ3E",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/technological-education/courses/thj3e",
+     "count": 0
+    },
+    {
+     "slug": "thj4m",
+     "label": "THJ4M Green Industries",
+     "name": "Green Industries",
+     "code": "THJ4M",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/technological-education/courses/thj4m",
+     "count": 0
+    },
+    {
+     "slug": "thj4e",
+     "label": "THJ4E Green Industries",
+     "name": "Green Industries",
+     "code": "THJ4E",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/technological-education/courses/thj4e",
+     "count": 0
+    },
+    {
+     "slug": "txj3e",
+     "label": "TXJ3E Hairstyling and Aesthetics",
+     "name": "Hairstyling and Aesthetics",
+     "code": "TXJ3E",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/technological-education/courses/txj3e",
+     "count": 0
+    },
+    {
+     "slug": "txj4e",
+     "label": "TXJ4E Hairstyling and Aesthetics",
+     "name": "Hairstyling and Aesthetics",
+     "code": "TXJ4E",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/technological-education/courses/txj4e",
+     "count": 0
+    },
+    {
+     "slug": "tpj3m",
+     "label": "TPJ3M Health Care",
+     "name": "Health Care",
+     "code": "TPJ3M",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/technological-education/courses/tpj3m",
+     "count": 0
+    },
+    {
+     "slug": "tpj3c",
+     "label": "TPJ3C Health Care",
+     "name": "Health Care",
+     "code": "TPJ3C",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/technological-education/courses/tpj3c",
+     "count": 0
+    },
+    {
+     "slug": "tpj4m",
+     "label": "TPJ4M Health Care",
+     "name": "Health Care",
+     "code": "TPJ4M",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/technological-education/courses/tpj4m",
+     "count": 0
+    },
+    {
+     "slug": "tpj4c",
+     "label": "TPJ4C Health Care",
+     "name": "Health Care",
+     "code": "TPJ4C",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/technological-education/courses/tpj4c",
+     "count": 0
+    },
+    {
+     "slug": "toj4c",
+     "label": "TOJ4C Child Development and Gerontology",
+     "name": "Child Development and Gerontology",
+     "code": "TOJ4C",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/technological-education/courses/toj4c",
+     "count": 0
+    },
+    {
+     "slug": "tpj4e",
+     "label": "TPJ4E Health Care: Support Services",
+     "name": "Health Care: Support Services",
+     "code": "TPJ4E",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/technological-education/courses/tpj4e",
+     "count": 0
+    },
+    {
+     "slug": "tfj3c",
+     "label": "TFJ3C Hospitality and Tourism",
+     "name": "Hospitality and Tourism",
+     "code": "TFJ3C",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/technological-education/courses/tfj3c",
+     "count": 0
+    },
+    {
+     "slug": "tfj3e",
+     "label": "TFJ3E Hospitality and Tourism",
+     "name": "Hospitality and Tourism",
+     "code": "TFJ3E",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/technological-education/courses/tfj3e",
+     "count": 0
+    },
+    {
+     "slug": "tfj4c",
+     "label": "TFJ4C Hospitality and Tourism",
+     "name": "Hospitality and Tourism",
+     "code": "TFJ4C",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/technological-education/courses/tfj4c",
+     "count": 0
+    },
+    {
+     "slug": "tfj4e",
+     "label": "TFJ4E Hospitality and Tourism",
+     "name": "Hospitality and Tourism",
+     "code": "TFJ4E",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/technological-education/courses/tfj4e",
+     "count": 0
+    },
+    {
+     "slug": "tmj3m",
+     "label": "TMJ3M Manufacturing Engineering Technology",
+     "name": "Manufacturing Engineering Technology",
+     "code": "TMJ3M",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/technological-education/courses/tmj3m",
+     "count": 0
+    },
+    {
+     "slug": "tmj3c",
+     "label": "TMJ3C Manufacturing Technology",
+     "name": "Manufacturing Technology",
+     "code": "TMJ3C",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/technological-education/courses/tmj3c",
+     "count": 0
+    },
+    {
+     "slug": "tmj3e",
+     "label": "TMJ3E Manufacturing Technology",
+     "name": "Manufacturing Technology",
+     "code": "TMJ3E",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/technological-education/courses/tmj3e",
+     "count": 0
+    },
+    {
+     "slug": "tmj4m",
+     "label": "TMJ4M Manufacturing Engineering Technology",
+     "name": "Manufacturing Engineering Technology",
+     "code": "TMJ4M",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/technological-education/courses/tmj4m",
+     "count": 0
+    },
+    {
+     "slug": "tmj4c",
+     "label": "TMJ4C Manufacturing Technology",
+     "name": "Manufacturing Technology",
+     "code": "TMJ4C",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/technological-education/courses/tmj4c",
+     "count": 0
+    },
+    {
+     "slug": "tmj4e",
+     "label": "TMJ4E Manufacturing Technology",
+     "name": "Manufacturing Technology",
+     "code": "TMJ4E",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/technological-education/courses/tmj4e",
+     "count": 0
+    },
+    {
+     "slug": "tdj3m",
+     "label": "TDJ3M Technological Design",
+     "name": "Technological Design",
+     "code": "TDJ3M",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/technological-education/courses/tdj3m",
+     "count": 0
+    },
+    {
+     "slug": "tdj3o",
+     "label": "TDJ3O Technological Design and the Environment",
+     "name": "Technological Design and the Environment",
+     "code": "TDJ3O",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/technological-education/courses/tdj3o",
+     "count": 0
+    },
+    {
+     "slug": "tdj4m",
+     "label": "TDJ4M Technological Design",
+     "name": "Technological Design",
+     "code": "TDJ4M",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/technological-education/courses/tdj4m",
+     "count": 0
+    },
+    {
+     "slug": "tdj4o",
+     "label": "TDJ4O Technological Design in the Twenty-first Century",
+     "name": "Technological Design in the Twenty-first Century",
+     "code": "TDJ4O",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/technological-education/courses/tdj4o",
+     "count": 0
+    },
+    {
+     "slug": "ttj3c",
+     "label": "TTJ3C Transportation Technology",
+     "name": "Transportation Technology",
+     "code": "TTJ3C",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/technological-education/courses/ttj3c",
+     "count": 0
+    },
+    {
+     "slug": "ttj3o",
+     "label": "TTJ30 Transportation Technology: Vehicle Ownership",
+     "name": "Transportation Technology: Vehicle Ownership",
+     "code": "TTJ30",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/technological-education/courses/ttj3o",
+     "count": 0
+    },
+    {
+     "slug": "ttj4c",
+     "label": "TTJ4C Transportation Technology",
+     "name": "Transportation Technology",
+     "code": "TTJ4C",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/technological-education/courses/ttj4c",
+     "count": 0
+    },
+    {
+     "slug": "ttj4e",
+     "label": "TTJ4E Transportation Technology: Vehicle Maintenance",
+     "name": "Transportation Technology: Vehicle Maintenance",
+     "code": "TTJ4E",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/technological-education/courses/ttj4e",
+     "count": 0
+    }
+   ]
+  },
+  {
+   "slug": "secondary-arts",
+   "title": "The Arts",
+   "level": "secondary",
+   "year": 2010,
+   "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-arts",
+   "courses": [
+    {
+     "slug": "atc1o",
+     "label": "ATC1O Dance",
+     "name": "Dance",
+     "code": "ATC1O",
+     "grade": "9",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-arts/courses/atc1o",
+     "count": 41
+    },
+    {
+     "slug": "atc2o",
+     "label": "ATC2O Dance",
+     "name": "Dance",
+     "code": "ATC2O",
+     "grade": "10",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-arts/courses/atc2o",
+     "count": 41
+    },
+    {
+     "slug": "atc3m",
+     "label": "ATC3M Dance",
+     "name": "Dance",
+     "code": "ATC3M",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-arts/courses/atc3m",
+     "count": 40
+    },
+    {
+     "slug": "atc3o",
+     "label": "ATC3O Dance",
+     "name": "Dance",
+     "code": "ATC3O",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-arts/courses/atc3o",
+     "count": 40
+    },
+    {
+     "slug": "atc4m",
+     "label": "ATC4M Dance",
+     "name": "Dance",
+     "code": "ATC4M",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-arts/courses/atc4m",
+     "count": 40
+    },
+    {
+     "slug": "atc4e",
+     "label": "ATC4E Dance",
+     "name": "Dance",
+     "code": "ATC4E",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-arts/courses/atc4e",
+     "count": 37
+    },
+    {
+     "slug": "ada1o",
+     "label": "ADA1O Drama",
+     "name": "Drama",
+     "code": "ADA1O",
+     "grade": "9",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-arts/courses/ada1o",
+     "count": 35
+    },
+    {
+     "slug": "ada2o",
+     "label": "ADA2O Drama",
+     "name": "Drama",
+     "code": "ADA2O",
+     "grade": "10",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-arts/courses/ada2o",
+     "count": 35
+    },
+    {
+     "slug": "ada3m",
+     "label": "ADA3M Drama",
+     "name": "Drama",
+     "code": "ADA3M",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-arts/courses/ada3m",
+     "count": 35
+    },
+    {
+     "slug": "ada3o",
+     "label": "ADA3O Drama",
+     "name": "Drama",
+     "code": "ADA3O",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-arts/courses/ada3o",
+     "count": 35
+    },
+    {
+     "slug": "ada4m",
+     "label": "ADA4M Drama",
+     "name": "Drama",
+     "code": "ADA4M",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-arts/courses/ada4m",
+     "count": 35
+    },
+    {
+     "slug": "ada4e",
+     "label": "ADA4E Drama",
+     "name": "Drama",
+     "code": "ADA4E",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-arts/courses/ada4e",
+     "count": 35
+    },
+    {
+     "slug": "alc1o-alc2o",
+     "label": "ALC1O/ALC2O Integrated Arts",
+     "name": "Integrated Arts",
+     "code": "ALC1O/ALC2O",
+     "grade": "9",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-arts/courses/alc1o-alc2o",
+     "count": 40
+    },
+    {
+     "slug": "aea3o-aea4o",
+     "label": "AEA3O/AEA4O Exploring and Creating in the Arts",
+     "name": "Exploring and Creating in the Arts",
+     "code": "AEA3O/AEA4O",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-arts/courses/aea3o-aea4o",
+     "count": 42
+    },
+    {
+     "slug": "asm2o",
+     "label": "ASM2O Media Arts",
+     "name": "Media Arts",
+     "code": "ASM2O",
+     "grade": "10",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-arts/courses/asm2o",
+     "count": 42
+    },
+    {
+     "slug": "asm3m",
+     "label": "ASM3M Media Arts",
+     "name": "Media Arts",
+     "code": "ASM3M",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-arts/courses/asm3m",
+     "count": 44
+    },
+    {
+     "slug": "asm3o",
+     "label": "ASM3O Media Arts",
+     "name": "Media Arts",
+     "code": "ASM3O",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-arts/courses/asm3o",
+     "count": 42
+    },
+    {
+     "slug": "asm4m",
+     "label": "ASM4M Media Arts",
+     "name": "Media Arts",
+     "code": "ASM4M",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-arts/courses/asm4m",
+     "count": 44
+    },
+    {
+     "slug": "asm4e",
+     "label": "ASM4E Media Arts",
+     "name": "Media Arts",
+     "code": "ASM4E",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-arts/courses/asm4e",
+     "count": 41
+    },
+    {
+     "slug": "amu1o",
+     "label": "AMU1O Music",
+     "name": "Music",
+     "code": "AMU1O",
+     "grade": "9",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-arts/courses/amu1o",
+     "count": 39
+    },
+    {
+     "slug": "amu2o",
+     "label": "AMU2O Music",
+     "name": "Music",
+     "code": "AMU2O",
+     "grade": "10",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-arts/courses/amu2o",
+     "count": 39
+    },
+    {
+     "slug": "amu3m",
+     "label": "AMU3M Music",
+     "name": "Music",
+     "code": "AMU3M",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-arts/courses/amu3m",
+     "count": 39
+    },
+    {
+     "slug": "amu3o",
+     "label": "AMU3O Music",
+     "name": "Music",
+     "code": "AMU3O",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-arts/courses/amu3o",
+     "count": 37
+    },
+    {
+     "slug": "amu4m",
+     "label": "AMU4M Music",
+     "name": "Music",
+     "code": "AMU4M",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-arts/courses/amu4m",
+     "count": 39
+    },
+    {
+     "slug": "amu4e",
+     "label": "AMU4E Music",
+     "name": "Music",
+     "code": "AMU4E",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-arts/courses/amu4e",
+     "count": 35
+    },
+    {
+     "slug": "avi1o",
+     "label": "AVI1O Visual Arts",
+     "name": "Visual Arts",
+     "code": "AVI1O",
+     "grade": "9",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-arts/courses/avi1o",
+     "count": 35
+    },
+    {
+     "slug": "avi2o",
+     "label": "AVI2O Visual Arts",
+     "name": "Visual Arts",
+     "code": "AVI2O",
+     "grade": "10",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-arts/courses/avi2o",
+     "count": 35
+    },
+    {
+     "slug": "avi3m",
+     "label": "AVI3M Visual Arts",
+     "name": "Visual Arts",
+     "code": "AVI3M",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-arts/courses/avi3m",
+     "count": 36
+    },
+    {
+     "slug": "avi3o",
+     "label": "AVI3O Visual Arts",
+     "name": "Visual Arts",
+     "code": "AVI3O",
+     "grade": "11",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-arts/courses/avi3o",
+     "count": 35
+    },
+    {
+     "slug": "avi4m",
+     "label": "AVI4M Visual Arts",
+     "name": "Visual Arts",
+     "code": "AVI4M",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-arts/courses/avi4m",
+     "count": 36
+    },
+    {
+     "slug": "avi4e",
+     "label": "AVI4E Visual Arts",
+     "name": "Visual Arts",
+     "code": "AVI4E",
+     "grade": "12",
+     "sourceUrl": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-arts/courses/avi4e",
+     "count": 31
+    }
+   ]
+  }
+ ]
+}
