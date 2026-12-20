@@ -139,12 +139,13 @@ export function SearchDialog() {
                 id={`hit-${i}`}
                 role="option"
                 aria-selected={i === active}
-                onMouseMove={() => setActive(i)}
+                // Ignore synthetic moves Chromium fires when results re-render under a still pointer.
+                onMouseMove={(e) => (e.movementX || e.movementY) && setActive(i)}
                 className={cn("flex items-start gap-3 rounded-md px-3 py-2", i === active && "bg-muted")}
               >
                 <button type="button" onClick={() => go(h)} className="min-w-0 flex-1 text-left">
                   <div className="flex items-center gap-2 text-xs text-muted-foreground">
-                    <span className="rounded bg-emerald-600/10 px-1.5 font-mono font-medium text-emerald-700 dark:text-emerald-400">
+                    <span className="rounded bg-primary/10 px-1.5 font-mono font-medium text-primary">
                       {h.code}
                     </span>
                     <span className="truncate">{h.label}</span>
@@ -158,7 +159,7 @@ export function SearchDialog() {
                   aria-pressed={on}
                   className={cn(
                     "mt-1 grid size-7 shrink-0 place-items-center rounded-md border",
-                    on ? "border-emerald-600 bg-emerald-600 text-white" : "hover:bg-background",
+                    on ? "border-primary bg-primary text-primary-foreground" : "hover:bg-background",
                   )}
                 >
                   {on ? <Check className="size-4" /> : <Plus className="size-4" />}

@@ -28,12 +28,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="flex min-h-full flex-col">
         <header className="sticky top-0 z-30 border-b bg-background/85 backdrop-blur print:hidden">
           <div className="mx-auto flex h-14 max-w-6xl items-center gap-4 px-4">
-            <Link href="/" className="font-semibold tracking-tight">
-              Curriculum<span className="text-emerald-600">Explorer</span>
+            <Link href="/" className="flex items-baseline gap-2 font-semibold tracking-tight">
+              Curriculum Explorer
+              <span className="hidden text-xs font-normal text-muted-foreground sm:inline">Ontario K–12 · unofficial</span>
             </Link>
-            <span className="hidden rounded-full border px-2 py-0.5 text-xs text-muted-foreground sm:inline">
-              Ontario · unofficial
-            </span>
             <div className="ml-auto w-full max-w-xs">
               <SearchButton compact />
             </div>

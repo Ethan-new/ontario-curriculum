@@ -130,7 +130,7 @@ export function SelectionTray() {
                 <ul className="space-y-2">
                   {ps.map((p) => (
                     <li key={p.id} className="flex gap-2 text-sm">
-                      <a href={`/${p.id}`} className="font-mono text-xs font-medium text-emerald-700 hover:underline dark:text-emerald-400">
+                      <a href={`/${p.id}`} className="font-mono text-xs font-medium text-primary hover:underline">
                         {p.code}
                       </a>
                       <span className="flex-1">{p.text}</span>

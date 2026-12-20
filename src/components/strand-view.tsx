@@ -16,32 +16,24 @@ function Row({ e, ctx, overall }: { e: Expectation; ctx: Ctx; overall?: boolean 
       data-exp
       tabIndex={-1}
       className={cn(
-        "group flex scroll-mt-20 gap-3 rounded-lg px-3 py-2 outline-none focus:ring-2 focus:ring-emerald-600/40",
+        "group grid scroll-mt-20 grid-cols-[auto_3rem_1fr_auto] gap-x-3 rounded-md px-2 py-1.5 outline-none focus:ring-2 focus:ring-ring/40",
         "target:bg-amber-100/70 data-hit:bg-amber-100/70 dark:target:bg-amber-400/15 dark:data-hit:bg-amber-400/15",
-        overall && "bg-muted/50",
+        "has-checked:bg-primary/5",
       )}
     >
       <PickBox item={{ id: idOf(ctx.subject, ctx.course, e.code), code: e.code, text, course: ctx.label }} />
-      <div className="min-w-0 flex-1">
-        <div className="flex items-center gap-2">
-          <Link
-            href={href}
-            className={cn(
-              "font-mono text-xs font-semibold text-emerald-700 hover:underline dark:text-emerald-400",
-              overall && "text-sm",
-            )}
-          >
-            {e.code}
-          </Link>
-          {e.title && <span className={cn("text-sm font-medium", overall && "font-semibold")}>{e.title}</span>}
-          {!ctx.compact && <CopyLink code={e.code} />}
-        </div>
+      <Link href={href} className="pt-[0.2rem] font-mono text-xs font-semibold text-primary hover:underline">
+        {e.code}
+      </Link>
+      <div className="min-w-0">
+        {overall && e.title && <div className="font-semibold">{e.title}</div>}
         {/* html is allowlist-sanitized at snapshot time (scripts/normalize.mts cleanHtml) */}
         <div
-          className={cn("expectation mt-0.5 text-[0.94rem] leading-relaxed", ctx.compact && "text-sm", overall && "font-medium")}
+          className={cn("expectation leading-relaxed", ctx.compact ? "text-sm" : "text-[0.94rem]", overall && "font-medium")}
           dangerouslySetInnerHTML={{ __html: e.html }}
         />
       </div>
+      {ctx.compact ? <span /> : <CopyLink code={e.code} />}
     </div>
   );
 }
@@ -49,23 +41,42 @@ function Row({ e, ctx, overall }: { e: Expectation; ctx: Ctx; overall?: boolean 
 export function StrandView({ strand, ctx }: { strand: Strand; ctx: Ctx }) {
   return (
     <section id={ctx.compact ? undefined : `strand-${strand.letter}`} className="scroll-mt-20">
-      <h2 className={cn("mb-3 font-semibold tracking-tight", ctx.compact ? "text-base" : "text-xl")}>
-        <span className="mr-2 text-emerald-600">{strand.letter}</span>
+      <h2 className={cn("mb-3 border-b pb-2 font-semibold tracking-tight", ctx.compact ? "text-base" : "text-xl")}>
+        <span className="mr-2 text-primary">{strand.letter}</span>
         {strand.title}
       </h2>
-      <div className="space-y-4">
+      {/* Official layout: every overall expectation first, then the specifics grouped under each. */}
+      <h3 className="mb-1 text-sm font-semibold text-muted-foreground">Overall expectations</h3>
+      <div className="space-y-1">
         {strand.overall.map((o) => (
-          <div key={o.code} className="space-y-1">
-            <Row e={o} ctx={ctx} overall />
-            {o.specifics.length > 0 && (
-              <div className="ml-4 space-y-0.5 border-l pl-2">
-                {o.specifics.map((s) => (
-                  <Row key={s.code} e={s} ctx={ctx} />
+          <Row key={o.code} e={o} ctx={ctx} overall />
+        ))}
+      </div>
+      {strand.overall.some((o) => o.specifics.length) && (
+        <h3 className="mt-8 mb-1 text-sm font-semibold text-muted-foreground">Specific expectations</h3>
+      )}
+      <div className="space-y-6">
+        {strand.overall
+          .filter((o) => o.specifics.length)
+          .map((o) => (
+            <div key={o.code}>
+              <h4 className="px-2 font-semibold">
+                <span className="mr-2 font-mono text-sm text-primary">{o.code}</span>
+                {o.title}
+              </h4>
+              <div className="mt-1 ml-[1.1rem] border-l pl-2">
+                {o.specifics.map((s, i) => (
+                  <div key={s.code}>
+                    {/* Consecutive specifics often share a topic title; show it once as a subheading. */}
+                    {s.title && s.title !== o.specifics[i - 1]?.title && (
+                      <h5 className={cn("mb-0.5 ml-9 text-sm font-semibold text-muted-foreground", i ? "mt-4" : "mt-2")}>{s.title}</h5>
+                    )}
+                    <Row e={s} ctx={ctx} />
+                  </div>
                 ))}
               </div>
-            )}
-          </div>
-        ))}
+            </div>
+          ))}
       </div>
     </section>
   );

@@ -57,7 +57,7 @@ export function CompareView({ subject, subjectTitle, courses }: { subject: strin
             onClick={() => toggle(c.slug)}
             className={cn(
               "rounded-full border px-3 py-1 text-sm transition",
-              picked.includes(c.slug) ? "border-emerald-600 bg-emerald-600 text-white" : "hover:bg-muted",
+              picked.includes(c.slug) ? "border-primary bg-primary text-primary-foreground" : "hover:bg-muted",
             )}
           >
             {c.label}

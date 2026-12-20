@@ -2,7 +2,7 @@ import type { SearchIndex } from "./types.ts";
 
 export type Hit = { key: string; label: string; code: string; text: string };
 
-type Prepared = { idx: SearchIndex; courseHay: string[]; rowHay: string[] };
+type Prepared = { idx: SearchIndex; courseHay: string[]; rowHay: string[]; secondLang: boolean[] };
 
 /** lowercase, strip accents, punctuation → spaces, padded so " tok" is a word-prefix test */
 const norm = (s: string) =>
@@ -13,6 +13,8 @@ export function prepare(idx: SearchIndex): Prepared {
     idx,
     courseHay: idx.courses.map(([key, label, grade]) => norm(`${label} ${key.replace(/[/-]/g, " ")} ${grade ? `grade ${grade}` : ""}`)),
     rowHay: idx.rows.map(([, code, text]) => norm(`${code} ${text}`)),
+    // FSL repeats the Language strands (reading, writing, oral…) and would crowd out the English results.
+    secondLang: idx.courses.map(([key]) => /^(elementary|secondary)-fsl\//.test(key)),
   };
 }
 
@@ -30,12 +32,12 @@ export function search(p: Prepared, query: string, limit = 50): Hit[] {
   const tokens = q.split(" ").filter((t) => t && t !== ".");
   if (!tokens.length && !grades.length) return [];
 
-  const scored: { row: number; score: number }[] = [];
-  const { idx, courseHay, rowHay } = p;
+  const scored: { row: number; score: number; demoted: boolean; overall: boolean }[] = [];
+  const { idx, courseHay, rowHay, secondLang } = p;
   for (let r = 0; r < idx.rows.length; r++) {
     const [ci, code] = idx.rows[r];
     const ch = courseHay[ci];
-    if (grades.length && !grades.some((g) => ch.includes(` grade ${g} `) || ch.includes(` ${g} `))) continue;
+    if (grades.length && !grades.some((g) => ch.includes(` grade ${g} `))) continue;
     const rh = rowHay[r];
     let score = 0;
     let ok = true;
@@ -48,9 +50,20 @@ export function search(p: Prepared, query: string, limit = 50): Hit[] {
         break;
       }
     }
-    if (ok) scored.push({ row: r, score });
+    // Rank FSL last unless the query names the program itself ("french", "immersion", "fsf1d").
+    if (ok)
+      scored.push({
+        row: r,
+        score,
+        demoted: secondLang[ci] && !tokens.some((t) => ch.includes(" " + t)),
+        // shortcut: overall = code without a dot (B1 vs B1.1); wrong for secondary Native Languages ("OE", then "1", "2"…), add a level field to the index if that matters
+        overall: !code.includes("."),
+      });
   }
-  scored.sort((a, b) => b.score - a.score || a.row - b.row); // stable: curriculum order breaks ties
+  // Overall expectations (B1, B2…) before their specifics; stable: curriculum order breaks ties
+  scored.sort(
+    (a, b) => Number(a.demoted) - Number(b.demoted) || Number(b.overall) - Number(a.overall) || b.score - a.score || a.row - b.row,
+  );
   return scored.slice(0, limit).map(({ row }) => {
     const [ci, code, text] = idx.rows[row];
     const [key, label] = idx.courses[ci];
