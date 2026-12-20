@@ -80,6 +80,7 @@ async function Body({ params }: Pick<PageProps<"/[subject]/[course]">, "params">
             <Link
               key={x.slug}
               href={`/${subject}/${x.slug}`}
+              prefetch
               aria-current={x.slug === course ? "page" : undefined}
               className={cn(
                 "shrink-0 rounded-md px-2.5 py-1 text-sm hover:bg-muted",
