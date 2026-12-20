@@ -4,6 +4,7 @@ import Link from "next/link";
 import { SearchButton, SearchDialog } from "@/components/search-dialog";
 import { SelectionTray } from "@/components/selection-tray";
 import { index } from "@/lib/curriculum";
+import { gradesOf } from "@/lib/search";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -51,7 +52,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             <p>Snapshot taken {index.generatedAt}.</p>
           </div>
         </footer>
-        <SearchDialog />
+        <SearchDialog
+          subjectOptions={index.subjects.flatMap(({ slug, title, level, courses }) => {
+            const searchable = courses.filter((c) => c.count);
+            return searchable.length ? [{ slug, title, level, grades: [...new Set(searchable.flatMap((c) => gradesOf(c.grade)))] }] : [];
+          })}
+        />
         <SelectionTray />
       </body>
     </html>

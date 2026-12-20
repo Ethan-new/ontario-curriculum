@@ -39,9 +39,9 @@ async function Body({ params }: Pick<PageProps<"/[subject]/[course]">, "params">
   if (!c) notFound();
   const s = getSubject(subject)!;
   const ctx = { subject, course, label: courseTitle(c) };
-  // Elementary: the same program in other grades. Secondary: every course in the subject.
+  const sameProgram = (name: string) => s.level === "secondary" || name === c.name;
   const siblings = s.courses
-    .filter((x) => x.count && (s.level === "secondary" || x.name === c.name))
+    .filter((x) => x.count && sameProgram(x.name))
     .toSorted((a, b) => (Number(a.grade) || 99) - (Number(b.grade) || 99));
   return (
     <main className="mx-auto max-w-6xl px-4 py-10">

@@ -1,11 +1,12 @@
 "use client";
 import { useRouter } from "next/navigation";
-import { useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
-import { Check, Plus, Search } from "lucide-react";
+import { Fragment, useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
+import { Check, Eye, EyeOff, Plus, Search, SlidersHorizontal, X } from "lucide-react";
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
 import { prepare, search, type Hit } from "@/lib/search";
 import { selection, useSelection } from "@/lib/selection";
-import type { SearchIndex } from "@/lib/types";
+import { stored, storedList } from "@/lib/stored";
+import type { SearchIndex, Subject } from "@/lib/types";
 import { cn } from "@/lib/utils";
 
 const OPEN = "oc:search-open";
@@ -21,6 +22,38 @@ export const loadSearch = () =>
       loading = null; // allow retry on next open
       throw e;
     }));
+
+const gradeFilter = storedList<string>("oc:filter-grades");
+const subjectFilter = storedList<string>("oc:filter-subjects");
+const chipsHiddenStore = stored("oc:filter-chips-hidden", false, (v) => typeof v === "boolean");
+const GRADES = ["Kindergarten", ...Array.from({ length: 12 }, (_, i) => String(i + 1))];
+const gradeName = (g: string) => (g === "Kindergarten" ? g : `Grade ${g}`);
+const LEVELS = [
+  ["elementary", "Elementary"],
+  ["secondary", "Secondary"],
+] as const;
+const levelRange = (level: Subject["level"]) => (level === "elementary" ? "K–8" : "9–12");
+type SubjectOption = Pick<Subject, "slug" | "title" | "level"> & { grades: string[] };
+const subjectOpen = (grades: string[], s: SubjectOption) => !grades.length || s.grades.some((g) => grades.includes(g));
+
+type ChipProps = { on: boolean; onClick: () => void; label?: string; disabled?: boolean; children: React.ReactNode };
+function Chip({ on, onClick, label, disabled, children }: ChipProps) {
+  return (
+    <button
+      type="button"
+      aria-pressed={label ? undefined : on}
+      aria-label={label}
+      disabled={disabled}
+      onClick={onClick}
+      className={cn(
+        "inline-flex h-7 items-center gap-1 rounded-md border px-2 text-xs transition disabled:opacity-40",
+        on ? "border-primary bg-primary text-primary-foreground" : "enabled:hover:bg-muted",
+      )}
+    >
+      {children}
+    </button>
+  );
+}
 
 export const openSearch = () => window.dispatchEvent(new Event(OPEN));
 
@@ -42,14 +75,18 @@ export function SearchButton({ compact = false }: { compact?: boolean }) {
   );
 }
 
-export function SearchDialog() {
+export function SearchDialog({ subjectOptions }: { subjectOptions: SubjectOption[] }) {
   const router = useRouter();
   const [open, setOpen] = useState(false);
   const [q, setQ] = useState("");
   const [idx, setIdx] = useState<ReturnType<typeof prepare> | null>(null);
   const [error, setError] = useState(false);
   const [active, setActive] = useState(0);
+  const [showFilters, setShowFilters] = useState(false);
+  const chipsHidden = chipsHiddenStore.useValue();
   const picked = useSelection();
+  const grades = gradeFilter.useValue();
+  const subjects = subjectFilter.useValue();
   const listRef = useRef<HTMLUListElement>(null);
   const dq = useDeferredValue(q);
 
@@ -75,7 +112,33 @@ export function SearchDialog() {
       loadSearch().then(setIdx, () => setError(true));
   }, [open, idx]);
 
-  const hits = useMemo(() => (idx ? search(idx, dq) : []), [idx, dq]);
+  const knownSubjects = useMemo(
+    () => subjectOptions.filter((s) => subjects.includes(s.slug)),
+    [subjectOptions, subjects],
+  );
+  const filterCount = grades.length + knownSubjects.length;
+  const filter = useMemo(() => ({ grades, subjects: knownSubjects.map((s) => s.slug) }), [grades, knownSubjects]);
+  const hits = useMemo(() => (idx ? search(idx, dq, filter) : []), [idx, dq, filter]);
+  const toggle = (store: typeof gradeFilter, v: string) => {
+    const cur = store.read();
+    store.write(cur.includes(v) ? cur.filter((x) => x !== v) : [...cur, v]);
+    setActive(0);
+  };
+  const toggleGrade = (g: string) => {
+    toggle(gradeFilter, g);
+    const next = gradeFilter.read();
+    subjectFilter.write(
+      subjectFilter.read().filter((slug) => {
+        const s = subjectOptions.find((o) => o.slug === slug);
+        return !s || subjectOpen(next, s);
+      }),
+    );
+  };
+  const clearFilters = () => {
+    gradeFilter.write([]);
+    subjectFilter.write([]);
+    setActive(0);
+  };
   const pickedIds = useMemo(() => new Set(picked.map((p) => p.id)), [picked]);
   useEffect(() => {
     listRef.current?.children[active]?.scrollIntoView({ block: "nearest" });
@@ -99,7 +162,7 @@ export function SearchDialog() {
 
   return (
     <Dialog open={open} onOpenChange={setOpen}>
-      <DialogContent showCloseButton={false} className="top-[12vh] translate-y-0 gap-0 p-0 sm:max-w-2xl">
+      <DialogContent showCloseButton={false} className="top-[12vh] flex max-h-[80dvh] translate-y-0 flex-col gap-0 p-0 sm:max-w-2xl">
         <DialogTitle className="sr-only">Search expectations</DialogTitle>
         <div className="flex items-center gap-2 border-b px-4">
           <Search className="size-4 text-muted-foreground" />
@@ -120,10 +183,117 @@ export function SearchDialog() {
             className="h-14 flex-1 bg-transparent text-base outline-none"
           />
         </div>
-        <ul id="search-results" role="listbox" ref={listRef} className="max-h-[60vh] overflow-y-auto p-2">
+        <div className="border-b px-4 py-2">
+          <div className="flex flex-wrap items-center gap-1.5">
+            <button
+              type="button"
+              onClick={() => setShowFilters((v) => !v)}
+              aria-expanded={showFilters}
+              aria-controls="search-filters"
+              className="inline-flex h-7 items-center gap-1.5 rounded-md px-2 text-xs font-medium text-muted-foreground hover:bg-muted hover:text-foreground"
+            >
+              <SlidersHorizontal className="size-3.5" />
+              Filters
+              {filterCount > 0 && (
+                <span className="rounded-full bg-primary px-1.5 text-[10px] text-primary-foreground">{filterCount}</span>
+              )}
+            </button>
+            {!showFilters && !chipsHidden && (
+              <>
+                {GRADES.filter((g) => grades.includes(g)).map((g) => (
+                  <Chip key={g} on label={`Remove ${gradeName(g)} filter`} onClick={() => toggleGrade(g)}>
+                    {gradeName(g)}
+                    <X className="size-3" />
+                  </Chip>
+                ))}
+                {knownSubjects.map((s) => (
+                  <Chip
+                    key={s.slug}
+                    on
+                    label={`Remove ${s.title} (${levelRange(s.level)}) filter`}
+                    onClick={() => toggle(subjectFilter, s.slug)}
+                  >
+                    {s.title}
+                    <span className="opacity-70">{levelRange(s.level)}</span>
+                    <X className="size-3" />
+                  </Chip>
+                ))}
+              </>
+            )}
+            {filterCount > 0 && (
+              <div className="ml-auto flex">
+                {!showFilters && (
+                  <button
+                    type="button"
+                    onClick={() => chipsHiddenStore.write(!chipsHidden)}
+                    aria-label={chipsHidden ? "Show active filters in the bar" : "Hide active filters from the bar"}
+                    className="inline-flex h-7 items-center gap-1 px-2 text-xs text-muted-foreground hover:text-foreground"
+                  >
+                    {chipsHidden ? <Eye className="size-3.5" /> : <EyeOff className="size-3.5" />}
+                    {chipsHidden ? "Show" : "Hide"}
+                  </button>
+                )}
+                {(showFilters || !chipsHidden) && (
+                  <button
+                    type="button"
+                    onClick={clearFilters}
+                    className="h-7 px-2 text-xs text-muted-foreground hover:text-foreground"
+                  >
+                    Clear
+                  </button>
+                )}
+              </div>
+            )}
+          </div>
+          {showFilters && (
+            <div id="search-filters" className="mt-2 max-h-[35vh] space-y-3 overflow-y-auto pb-1">
+              <fieldset>
+                <legend className="mb-1.5 text-xs font-medium text-muted-foreground">Grade</legend>
+                <div className="flex flex-wrap gap-1.5">
+                  {GRADES.map((g) => (
+                    <Fragment key={g}>
+                      {g === "9" && <span aria-hidden className="mx-1 w-px self-stretch bg-border" />}
+                      <Chip on={grades.includes(g)} onClick={() => toggleGrade(g)}>
+                        <span className="min-w-4 text-center">{g === "Kindergarten" ? "K" : g}</span>
+                      </Chip>
+                    </Fragment>
+                  ))}
+                </div>
+              </fieldset>
+              {LEVELS.map(([level, name]) => {
+                const options = subjectOptions.filter((s) => s.level === level);
+                return (
+                  <fieldset key={level}>
+                    <legend className="mb-1.5 text-xs font-medium text-muted-foreground">
+                      {name} subjects <span className="font-normal">· {levelRange(level)}</span>
+                      {!options.some((s) => subjectOpen(grades, s)) && (
+                        <span className="font-normal"> · not in the picked grades</span>
+                      )}
+                    </legend>
+                    <div className="flex flex-wrap gap-1.5">
+                      {options.map((s) => (
+                        <Chip
+                          key={s.slug}
+                          on={subjects.includes(s.slug)}
+                          disabled={!subjectOpen(grades, s)}
+                          onClick={() => toggle(subjectFilter, s.slug)}
+                        >
+                          {s.title}
+                        </Chip>
+                      ))}
+                    </div>
+                  </fieldset>
+                );
+              })}
+            </div>
+          )}
+        </div>
+        <ul id="search-results" role="listbox" ref={listRef} className="max-h-[60vh] min-h-0 flex-1 overflow-y-auto p-2">
           {error && <li className="p-4 text-sm text-destructive">Couldn’t load the search index. Close and try again.</li>}
           {!error && !idx && <li className="p-4 text-sm text-muted-foreground">Loading index…</li>}
-          {idx && dq && !hits.length && <li className="p-4 text-sm text-muted-foreground">No expectations match “{dq}”.</li>}
+          {idx && dq && !hits.length && (
+            <li className="p-4 text-sm text-muted-foreground">No expectations match “{dq}”{filterCount > 0 && " with these filters"}.</li>
+          )}
           {idx && !dq && (
             <li className="p-4 text-sm text-muted-foreground">
               Every word must match. Narrow by grade (<b>gr4</b>), course code (<b>mth1w</b>) or expectation code (<b>b2.1</b>).

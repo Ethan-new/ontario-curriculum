@@ -86,3 +86,21 @@ test("overall expectations rank before specifics", () => {
   assert.deepEqual(search(p4, "gr4 numbers").map((h) => h.code), ["B1", "B2", "B1.1", "B2.1"]);
   assert.deepEqual(search(p4, "b2.1").map((h) => h.code), ["B2.1"]);
 });
+
+test("grade and subject filters narrow results and combine with typed grades", () => {
+  const f = (grades: string[], subjects: string[]) => ({ grades, subjects });
+  assert.deepEqual(
+    search(p, "fractions", f(["3"], [])).map((h) => h.code),
+    ["B2.1"],
+  );
+  assert.deepEqual(search(p, "b1.1", f([], ["secondary-science"])).map((h) => h.key), ["secondary-science/snc1w"]);
+  assert.deepEqual(search(p, "b1.1", f(["9", "4"], ["elementary-mathematics"])).map((h) => h.key), ["elementary-mathematics/g4-math"]);
+  assert.deepEqual(search(p, "gr3 b1.1", f(["4"], [])), []);
+});
+
+test("a course without a grade (ESL levels) counts as every secondary grade", () => {
+  const esl = prepare({ courses: [["sec-esl-eld/eslao", "ESLAO ESL Level 1", null]], rows: [[0, "A1", "Listening: vocabulary"]] });
+  assert.equal(search(esl, "vocabulary", { grades: ["9"], subjects: [] }).length, 1);
+  assert.equal(search(esl, "gr11 vocabulary").length, 1);
+  assert.equal(search(esl, "vocabulary", { grades: ["4"], subjects: [] }).length, 0);
+});

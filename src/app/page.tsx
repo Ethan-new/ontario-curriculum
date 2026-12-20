@@ -4,13 +4,11 @@ import { index } from "@/lib/curriculum";
 import { cn } from "@/lib/utils";
 
 const total = index.subjects.reduce((n, s) => n + s.courses.reduce((m, c) => m + c.count, 0), 0);
-// Core subjects first, the order a homeroom teacher plans in.
 const ORDER = ["kindergarten", "elementary-language", "elementary-mathematics", "science-technology", "elementary-sshg"];
 const rank = (slug: string) => (ORDER.indexOf(slug) + 1 || ORDER.length + 1);
 const elementary = index.subjects.filter((s) => s.level === "elementary").toSorted((a, b) => rank(a.slug) - rank(b.slug));
 const secondary = index.subjects.filter((s) => s.level === "secondary");
 const GRADES = ["Kindergarten", "1", "2", "3", "4", "5", "6", "7", "8"];
-// "History (effective beginning in the 2026–27 school year)" → "History", "Core French Program" → "Core French"
 const short = (name: string) => name.replace(/\s*\(.*\)$/, "").replace(/ Program$/, "");
 
 const rowCls = "grid gap-x-6 gap-y-1 border-t py-3 sm:grid-cols-[13rem_1fr]";

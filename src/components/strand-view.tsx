@@ -45,7 +45,6 @@ export function StrandView({ strand, ctx }: { strand: Strand; ctx: Ctx }) {
         <span className="mr-2 text-primary">{strand.letter}</span>
         {strand.title}
       </h2>
-      {/* Official layout: every overall expectation first, then the specifics grouped under each. */}
       <h3 className="mb-1 text-sm font-semibold text-muted-foreground">Overall expectations</h3>
       <div className="space-y-1">
         {strand.overall.map((o) => (
@@ -67,7 +66,6 @@ export function StrandView({ strand, ctx }: { strand: Strand; ctx: Ctx }) {
               <div className="mt-1 ml-[1.1rem] border-l pl-2">
                 {o.specifics.map((s, i) => (
                   <div key={s.code}>
-                    {/* Consecutive specifics often share a topic title; show it once as a subheading. */}
                     {s.title && s.title !== o.specifics[i - 1]?.title && (
                       <h5 className={cn("mb-0.5 ml-9 text-sm font-semibold text-muted-foreground", i ? "mt-4" : "mt-2")}>{s.title}</h5>
                     )}

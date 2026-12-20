@@ -48,7 +48,6 @@ async function Body({ params }: Pick<PageProps<"/[subject]">, "params">) {
   const s = getSubject((await params).subject);
   if (!s) notFound();
   const digital = s.courses.filter((c) => c.count);
-  // Grade order, digital courses before PDF-only ones within a grade.
   const sorted = s.courses.toSorted((a, b) => (Number(a.grade) || 99) - (Number(b.grade) || 99) || Number(!a.count) - Number(!b.count));
   const byGrade = Map.groupBy(sorted, (c) => (s.level === "secondary" && c.grade ? `Grade ${c.grade}` : ""));
   return (
