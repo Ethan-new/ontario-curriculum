@@ -9,6 +9,7 @@ import { StrandView } from "@/components/strand-view";
 import { buttonVariants } from "@/components/ui/button";
 import { courseTitle } from "@/lib/export";
 import { getCourse, getSubject, index } from "@/lib/curriculum";
+import { cn } from "@/lib/utils";
 
 export const generateStaticParams = () =>
   index.subjects.flatMap((s) => s.courses.filter((c) => c.count).map((c) => ({ subject: s.slug, course: c.slug })));
@@ -38,6 +39,10 @@ async function Body({ params }: Pick<PageProps<"/[subject]/[course]">, "params">
   if (!c) notFound();
   const s = getSubject(subject)!;
   const ctx = { subject, course, label: courseTitle(c) };
+  const sameProgram = (name: string) => s.level === "secondary" || name === c.name;
+  const siblings = s.courses
+    .filter((x) => x.count && sameProgram(x.name))
+    .toSorted((a, b) => (Number(a.grade) || 99) - (Number(b.grade) || 99));
   return (
     <main className="mx-auto max-w-6xl px-4 py-10">
       <CourseKeys />
@@ -69,8 +74,27 @@ async function Body({ params }: Pick<PageProps<"/[subject]/[course]">, "params">
           </a>
         </div>
       </div>
+      {siblings.length > 1 && (
+        <nav aria-label={s.level === "elementary" ? "Grades" : "Courses"} className="mt-5 flex gap-1 overflow-x-auto border-b pb-3">
+          {siblings.map((x) => (
+            <Link
+              key={x.slug}
+              href={`/${subject}/${x.slug}`}
+              prefetch
+              aria-current={x.slug === course ? "page" : undefined}
+              className={cn(
+                "shrink-0 rounded-md px-2.5 py-1 text-sm hover:bg-muted",
+                s.level === "secondary" && "font-mono",
+                x.slug === course && "bg-primary text-primary-foreground hover:bg-primary",
+              )}
+            >
+              {s.level === "secondary" ? (x.code ?? x.name) : x.grade && /^\d+$/.test(x.grade) ? `Grade ${x.grade}` : x.label}
+            </Link>
+          ))}
+        </nav>
+      )}
       <div className="mt-8 grid gap-8 lg:grid-cols-[14rem_1fr]">
-        <aside className="lg:sticky lg:top-20 lg:h-fit">
+        <aside className="min-w-0 lg:sticky lg:top-20 lg:h-fit">
           <nav aria-label="Strands" className="flex gap-1 overflow-x-auto lg:flex-col">
             {c.strands.map((st) => (
               <a
@@ -78,7 +102,7 @@ async function Body({ params }: Pick<PageProps<"/[subject]/[course]">, "params">
                 href={`#strand-${st.letter}`}
                 className="flex shrink-0 gap-2 rounded-md px-2 py-1.5 text-sm hover:bg-muted"
               >
-                <span className="font-semibold text-emerald-600">{st.letter}</span>
+                <span className="font-semibold text-primary">{st.letter}</span>
                 <span className="lg:line-clamp-2">{st.title}</span>
               </a>
             ))}

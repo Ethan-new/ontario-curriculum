@@ -11,7 +11,7 @@ export const generateStaticParams = () =>
 
 export async function generateMetadata({ params }: PageProps<"/[subject]/compare">): Promise<Metadata> {
   const s = getSubject((await params).subject);
-  return s ? { title: `Compare ${s.title}`, description: `See how ${s.title} expectations progress side by side.` } : {};
+  return s && s.courses.filter((c) => c.count).length > 1 ? { title: `Compare ${s.title}`, description: `See how ${s.title} expectations progress side by side.` } : {};
 }
 
 export default function ComparePage({ params }: PageProps<"/[subject]/compare">) {
@@ -24,8 +24,8 @@ export default function ComparePage({ params }: PageProps<"/[subject]/compare">)
 
 async function Body({ params }: Pick<PageProps<"/[subject]/compare">, "params">) {
   const s = getSubject((await params).subject);
-  if (!s) notFound();
-  const courses = s.courses.filter((c) => c.count).map((c) => ({ slug: c.slug, label: c.code ?? c.label }));
+  const courses = s?.courses.filter((c) => c.count).map((c) => ({ slug: c.slug, label: c.code ?? c.label })) ?? [];
+  if (!s || courses.length < 2) notFound();
   return (
     <main className="mx-auto max-w-[96rem] px-4 py-10">
       <nav className="text-sm text-muted-foreground">

@@ -41,3 +41,66 @@ test("course words narrow results (code or subject)", () => {
   assert.deepEqual(codes("snc1w"), ["snc1w#B1.1"]);
   assert.deepEqual(codes("science cell"), ["snc1w#B1.1"]);
 });
+
+test("French as a Second Language ranks after Language unless the query names French", () => {
+  const p2 = prepare({
+    courses: [
+      ["elementary-fsl/immersion-g4", "Grade 4 · French Immersion Program", "4"],
+      ["elementary-language/grade-4", "Grade 4 · Language", "4"],
+    ],
+    rows: [
+      [0, "B1.1", "Reading: read a variety of texts"],
+      [1, "C1.1", "Reading: read a variety of texts"],
+    ],
+  });
+  const keys = (q: string) => search(p2, q).map((h) => h.key.split("/")[0]);
+  assert.deepEqual(keys("gr4 reading"), ["elementary-language", "elementary-fsl"]);
+  assert.deepEqual(keys("immersion reading"), ["elementary-fsl"]);
+  assert.deepEqual(keys("french reading")[0], "elementary-fsl");
+});
+
+test("a grade filter does not match level numbers in course names", () => {
+  const p3 = prepare({
+    courses: [
+      ["sec-esl-eld/esldo", "ESLDO English as a Second Language ESL Level 4", null],
+      ["elementary-language/grade-4", "Grade 4 · Language", "4"],
+    ],
+    rows: [
+      [0, "B1.1", "Reading: read texts"],
+      [1, "C1.1", "Reading: read texts"],
+    ],
+  });
+  assert.deepEqual(search(p3, "gr4 reading").map((h) => h.key), ["elementary-language/grade-4"]);
+});
+
+test("overall expectations rank before specifics", () => {
+  const p4 = prepare({
+    courses: [["elementary-mathematics/g4-math", "Grade 4 · Mathematics", "4"]],
+    rows: [
+      [0, "B1", "Number Sense: demonstrate an understanding of numbers"],
+      [0, "B1.1", "Whole Numbers: read and represent whole numbers"],
+      [0, "B2", "Operations: use knowledge of numbers and operations"],
+      [0, "B2.1", "Properties: use numbers and the properties of operations"],
+    ],
+  });
+  assert.deepEqual(search(p4, "gr4 numbers").map((h) => h.code), ["B1", "B2", "B1.1", "B2.1"]);
+  assert.deepEqual(search(p4, "b2.1").map((h) => h.code), ["B2.1"]);
+});
+
+test("grade and subject filters narrow results and combine with typed grades", () => {
+  const f = (grades: string[], subjects: string[]) => ({ grades, subjects });
+  assert.deepEqual(
+    search(p, "fractions", f(["3"], [])).map((h) => h.code),
+    ["B2.1"],
+  );
+  assert.deepEqual(search(p, "b1.1", f([], ["secondary-science"])).map((h) => h.key), ["secondary-science/snc1w"]);
+  assert.deepEqual(search(p, "b1.1", f(["9", "4"], ["elementary-mathematics"])).map((h) => h.key), ["elementary-mathematics/g4-math"]);
+  assert.deepEqual(search(p, "gr3 b1.1", f(["4"], [])), []);
+});
+
+test("a course without a grade (ESL levels) counts as every secondary grade", () => {
+  const esl = prepare({ courses: [["sec-esl-eld/eslao", "ESLAO ESL Level 1", null]], rows: [[0, "A1", "Listening: vocabulary"]] });
+  assert.equal(search(esl, "vocabulary", { grades: ["9"], subjects: [] }).length, 1);
+  assert.equal(search(esl, "gr11 vocabulary").length, 1);
+  assert.equal(search(esl, "vocabulary", { grades: ["4"], subjects: [] }).length, 0);
+});

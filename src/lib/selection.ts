@@ -1,42 +1,11 @@
 "use client";
-import { useSyncExternalStore } from "react";
 import type { Picked } from "./export";
+import { storedList } from "./stored";
 
 // Picked expectations persist in localStorage, so a teacher can collect across courses and tabs.
-const KEY = "oc:selection";
-const EVENT = "oc:selection";
-const EMPTY: Picked[] = [];
-let cacheRaw: string | null = null;
-let cacheVal: Picked[] = EMPTY;
+const { read, write, useValue } = storedList<Picked>("oc:selection");
 
-function read(): Picked[] {
-  const raw = localStorage.getItem(KEY);
-  if (raw !== cacheRaw) {
-    cacheRaw = raw;
-    try {
-      cacheVal = raw ? (JSON.parse(raw) as Picked[]) : EMPTY;
-    } catch {
-      cacheVal = EMPTY;
-    }
-  }
-  return cacheVal;
-}
-
-function write(next: Picked[]) {
-  localStorage.setItem(KEY, JSON.stringify(next));
-  window.dispatchEvent(new Event(EVENT));
-}
-
-function subscribe(cb: () => void) {
-  window.addEventListener(EVENT, cb);
-  window.addEventListener("storage", cb); // other tabs
-  return () => {
-    window.removeEventListener(EVENT, cb);
-    window.removeEventListener("storage", cb);
-  };
-}
-
-export const useSelection = () => useSyncExternalStore(subscribe, read, () => EMPTY);
+export const useSelection = useValue;
 
 export const selection = {
   toggle(p: Picked) {

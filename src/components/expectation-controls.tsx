@@ -13,7 +13,7 @@ export function PickBox({ item }: { item: Picked }) {
       onChange={() => selection.toggle(item)}
       aria-label={`Select ${item.code}`}
       data-pick
-      className="mt-1 size-4 shrink-0 cursor-pointer accent-emerald-600"
+      className="mt-1 size-4 shrink-0 cursor-pointer accent-primary"
     />
   );
 }

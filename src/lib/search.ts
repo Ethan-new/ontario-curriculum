@@ -1,8 +1,12 @@
 import type { SearchIndex } from "./types.ts";
 
 export type Hit = { key: string; label: string; code: string; text: string };
+export type Filter = { grades: string[]; subjects: string[] };
+const ANY: Filter = { grades: [], subjects: [] };
+const SECONDARY_GRADES = ["9", "10", "11", "12"];
+export const gradesOf = (grade: string | null) => (grade ? [grade] : SECONDARY_GRADES);
 
-type Prepared = { idx: SearchIndex; courseHay: string[]; rowHay: string[] };
+type Prepared = { idx: SearchIndex; courseHay: string[]; rowHay: string[]; fsl: boolean[] };
 
 /** lowercase, strip accents, punctuation → spaces, padded so " tok" is a word-prefix test */
 const norm = (s: string) =>
@@ -13,6 +17,7 @@ export function prepare(idx: SearchIndex): Prepared {
     idx,
     courseHay: idx.courses.map(([key, label, grade]) => norm(`${label} ${key.replace(/[/-]/g, " ")} ${grade ? `grade ${grade}` : ""}`)),
     rowHay: idx.rows.map(([, code, text]) => norm(`${code} ${text}`)),
+    fsl: idx.courses.map(([key]) => /^(elementary|secondary)-fsl\//.test(key)),
   };
 }
 
@@ -20,7 +25,7 @@ const CODE = /^[a-z]{1,2}\d{1,2}(\.\d{1,2})?$/; // b1, b1.2, oe…
 const GRADE = /\b(?:grade|gr|g)\s*(\d{1,2}|k)\b/g; // "gr4", "grade 4", "g9", "gk"
 
 // shortcut: linear scan over ~15k rows (<10 ms); swap for minisearch if the index grows past ~50k rows
-export function search(p: Prepared, query: string, limit = 50): Hit[] {
+export function search(p: Prepared, query: string, filter = ANY, limit = 50): Hit[] {
   let q = norm(query);
   const grades: string[] = [];
   q = q.replace(GRADE, (_, g: string) => {
@@ -30,12 +35,18 @@ export function search(p: Prepared, query: string, limit = 50): Hit[] {
   const tokens = q.split(" ").filter((t) => t && t !== ".");
   if (!tokens.length && !grades.length) return [];
 
-  const scored: { row: number; score: number }[] = [];
-  const { idx, courseHay, rowHay } = p;
+  const scored: { row: number; score: number; demoted: boolean; overall: boolean }[] = [];
+  const { idx, courseHay, rowHay, fsl } = p;
+  const allowed = idx.courses.map(
+    ([key, , grade]) =>
+      (!grades.length || gradesOf(grade).some((g) => grades.includes(g.toLowerCase()))) &&
+      (!filter.grades.length || gradesOf(grade).some((g) => filter.grades.includes(g))) &&
+      (!filter.subjects.length || filter.subjects.includes(key.slice(0, key.indexOf("/")))),
+  );
   for (let r = 0; r < idx.rows.length; r++) {
     const [ci, code] = idx.rows[r];
+    if (!allowed[ci]) continue;
     const ch = courseHay[ci];
-    if (grades.length && !grades.some((g) => ch.includes(` grade ${g} `) || ch.includes(` ${g} `))) continue;
     const rh = rowHay[r];
     let score = 0;
     let ok = true;
@@ -48,9 +59,18 @@ export function search(p: Prepared, query: string, limit = 50): Hit[] {
         break;
       }
     }
-    if (ok) scored.push({ row: r, score });
+    const namesCourse = tokens.some((t) => ch.includes(" " + t));
+    if (ok)
+      scored.push({
+        row: r,
+        score,
+        demoted: fsl[ci] && !namesCourse,
+        overall: !code.includes("."),
+      });
   }
-  scored.sort((a, b) => b.score - a.score || a.row - b.row); // stable: curriculum order breaks ties
+  scored.sort(
+    (a, b) => Number(a.demoted) - Number(b.demoted) || Number(b.overall) - Number(a.overall) || b.score - a.score || a.row - b.row,
+  );
   return scored.slice(0, limit).map(({ row }) => {
     const [ci, code, text] = idx.rows[row];
     const [key, label] = idx.courses[ci];

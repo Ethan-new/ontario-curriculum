@@ -15,23 +15,22 @@ export async function generateMetadata({ params }: PageProps<"/[subject]">): Pro
   return s ? { title: `${s.title} (${s.level})`, description: `All ${s.title} expectations, ${s.level} Ontario curriculum.` } : {};
 }
 
-function CourseCard({ subject, c }: { subject: string; c: CourseRef }) {
+function CourseRow({ subject, c }: { subject: string; c: CourseRef }) {
+  const title = c.code ?? (c.grade && /^\d+$/.test(c.grade) ? `Grade ${c.grade}` : (c.grade ?? c.name));
   const body = (
     <>
-      <span className="font-medium">{c.code ?? (c.grade && /^\d+$/.test(c.grade) ? `Grade ${c.grade}` : c.grade ?? c.name)}</span>
-      <span className="line-clamp-2 text-sm text-muted-foreground">{c.code || c.grade ? c.name : ""}</span>
-      <span className="mt-auto pt-2 text-xs text-muted-foreground">
-        {c.count ? `${c.count} expectations` : <>PDF only <ArrowUpRight className="inline size-3" /></>}
-      </span>
+      <span className={c.code ? "font-mono text-sm" : "font-medium"}>{title}</span>
+      <span className="min-w-0 flex-1 truncate">{c.code || c.grade ? c.name : ""}</span>
+      <span className="shrink-0 text-sm text-muted-foreground">{c.count ? `${c.count} expectations` : "PDF only ↗"}</span>
     </>
   );
-  const cls = "flex h-full flex-col rounded-lg border p-3 transition hover:border-emerald-600/50 hover:bg-muted/40";
+  const cls = "flex items-baseline gap-4 border-t py-2.5 hover:bg-muted/50";
   return c.count ? (
-    <Link href={`/${subject}/${c.slug}`} className={cls}>
+    <Link href={`/${subject}/${c.slug}`} className={`${cls} [&>span:first-child]:text-primary`}>
       {body}
     </Link>
   ) : (
-    <a href={c.sourceUrl} target="_blank" rel="noreferrer" className={`${cls} opacity-70`}>
+    <a href={c.sourceUrl} target="_blank" rel="noreferrer" className={`${cls} text-muted-foreground`}>
       {body}
     </a>
   );
@@ -49,9 +48,10 @@ async function Body({ params }: Pick<PageProps<"/[subject]">, "params">) {
   const s = getSubject((await params).subject);
   if (!s) notFound();
   const digital = s.courses.filter((c) => c.count);
-  const byGrade = Map.groupBy(s.courses, (c) => (s.level === "secondary" && c.grade ? `Grade ${c.grade}` : ""));
+  const sorted = s.courses.toSorted((a, b) => (Number(a.grade) || 99) - (Number(b.grade) || 99) || Number(!a.count) - Number(!b.count));
+  const byGrade = Map.groupBy(sorted, (c) => (s.level === "secondary" && c.grade ? `Grade ${c.grade}` : ""));
   return (
-    <main className="mx-auto max-w-6xl px-4 py-10">
+    <main className="mx-auto max-w-5xl px-4 py-10">
       <nav className="text-sm text-muted-foreground">
         <Link href="/" className="hover:underline">
           Home
@@ -78,11 +78,11 @@ async function Body({ params }: Pick<PageProps<"/[subject]">, "params">) {
       <div className="mt-8 space-y-8">
         {[...byGrade].map(([grade, courses]) => (
           <section key={grade}>
-            {grade && <h2 className="mb-3 text-sm font-semibold tracking-wide text-muted-foreground uppercase">{grade}</h2>}
-            <ul className="grid gap-3 sm:grid-cols-3 lg:grid-cols-4">
+            {grade && <h2 className="mb-2 font-semibold">{grade}</h2>}
+            <ul className="border-b">
               {courses.map((c) => (
                 <li key={c.slug}>
-                  <CourseCard subject={s.slug} c={c} />
+                  <CourseRow subject={s.slug} c={c} />
                 </li>
               ))}
             </ul>

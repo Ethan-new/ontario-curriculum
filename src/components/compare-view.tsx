@@ -7,6 +7,7 @@ import { cn } from "@/lib/utils";
 import { StrandView } from "./strand-view";
 
 type Option = { slug: string; label: string };
+const MIN = 2;
 const MAX = 4;
 
 export function CompareView({ subject, subjectTitle, courses }: { subject: string; subjectTitle: string; courses: Option[] }) {
@@ -17,7 +18,7 @@ export function CompareView({ subject, subjectTitle, courses }: { subject: strin
   const fromUrl = (params.get("g") ?? "").split(",").filter((g) => valid.has(g));
   // Default: the requested course plus its neighbours, or the first three.
   let picked = fromUrl.slice(0, MAX);
-  if (picked.length < 2) {
+  if (picked.length < MIN) {
     const at = Math.max(0, courses.findIndex((c) => c.slug === picked[0]));
     const start = Math.max(0, Math.min(at - 1, courses.length - 3));
     picked = courses.slice(start, start + 3).map((c) => c.slug);
@@ -54,10 +55,11 @@ export function CompareView({ subject, subjectTitle, courses }: { subject: strin
             key={c.slug}
             type="button"
             aria-pressed={picked.includes(c.slug)}
+            disabled={picked.length <= MIN && picked.includes(c.slug)}
             onClick={() => toggle(c.slug)}
             className={cn(
-              "rounded-full border px-3 py-1 text-sm transition",
-              picked.includes(c.slug) ? "border-emerald-600 bg-emerald-600 text-white" : "hover:bg-muted",
+              "rounded-full border px-3 py-1 text-sm transition disabled:cursor-not-allowed disabled:opacity-60",
+              picked.includes(c.slug) ? "border-primary bg-primary text-primary-foreground" : "hover:bg-muted",
             )}
           >
             {c.label}
