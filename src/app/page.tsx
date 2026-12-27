@@ -1,7 +1,10 @@
 import Link from "next/link";
 import { SearchButton } from "@/components/search-dialog";
 import { index } from "@/lib/curriculum";
+import { homeMeta } from "@/lib/seo";
 import { cn } from "@/lib/utils";
+
+export const metadata = homeMeta();
 
 const total = index.subjects.reduce((n, s) => n + s.courses.reduce((m, c) => m + c.count, 0), 0);
 const ORDER = ["kindergarten", "elementary-language", "elementary-mathematics", "science-technology", "elementary-sshg"];
@@ -39,7 +42,8 @@ export default function Home() {
               <ul className="flex flex-wrap gap-x-5 gap-y-1">
                 {courses.map(({ s, c }) => (
                   <li key={`${s.slug}/${c.slug}`}>
-                    <Link href={`/${s.slug}/${c.slug}`} className="text-primary hover:underline">
+                    {/* No prefetch: this page links to every course, so it would download the whole site. */}
+                    <Link href={`/${s.slug}/${c.slug}`} prefetch={false} className="text-primary hover:underline">
                       {short(c.name)}
                     </Link>
                   </li>
@@ -75,7 +79,12 @@ export default function Home() {
               <ul className="flex flex-wrap gap-x-4 gap-y-1 font-mono text-sm">
                 {digital.map((c) => (
                   <li key={c.slug}>
-                    <Link href={`/${s.slug}/${c.slug}`} title={c.name} className={cn("text-primary hover:underline", !c.code && "font-sans")}>
+                    <Link
+                      href={`/${s.slug}/${c.slug}`}
+                      prefetch={false}
+                      title={c.name}
+                      className={cn("text-primary hover:underline", !c.code && "font-sans")}
+                    >
                       {c.code ?? short(c.name)}
                     </Link>
                   </li>

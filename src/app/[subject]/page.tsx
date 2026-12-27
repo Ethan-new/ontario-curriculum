@@ -1,18 +1,20 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { PageSkeleton } from "@/components/page-skeleton";
-import { Suspense } from "react";
 import { ArrowUpRight, Columns3 } from "lucide-react";
 import { buttonVariants } from "@/components/ui/button";
 import { getSubject, index } from "@/lib/curriculum";
+import { subjectMeta } from "@/lib/seo";
 import type { CourseRef } from "@/lib/types";
 
 export const generateStaticParams = () => index.subjects.map((s) => ({ subject: s.slug }));
 
+// Every valid page is prerendered, so anything else is a real 404.
+export const dynamicParams = false;
+
 export async function generateMetadata({ params }: PageProps<"/[subject]">): Promise<Metadata> {
   const s = getSubject((await params).subject);
-  return s ? { title: `${s.title} (${s.level})`, description: `All ${s.title} expectations, ${s.level} Ontario curriculum.` } : {};
+  return s ? subjectMeta(s) : {};
 }
 
 function CourseRow({ subject, c }: { subject: string; c: CourseRef }) {
@@ -36,15 +38,7 @@ function CourseRow({ subject, c }: { subject: string; c: CourseRef }) {
   );
 }
 
-export default function SubjectPage({ params }: PageProps<"/[subject]">) {
-  return (
-    <Suspense fallback={<PageSkeleton />}>
-      <Body params={params} />
-    </Suspense>
-  );
-}
-
-async function Body({ params }: Pick<PageProps<"/[subject]">, "params">) {
+export default async function SubjectPage({ params }: PageProps<"/[subject]">) {
   const s = getSubject((await params).subject);
   if (!s) notFound();
   const digital = s.courses.filter((c) => c.count);

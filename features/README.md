@@ -14,7 +14,7 @@ What a user can reach, and the recipe that proves each one. Drive them with the 
 | `subject` | `/secondary-mathematics` | Courses grouped by grade, digital first. Digital courses link in-app; PDF-only courses link to the official page. |
 | `grades` | `/elementary-mathematics/g4-math` | The switcher under the title links the same program in every grade (secondary: every course code in the subject), current one marked `aria-current`. |
 
-Known gaps: the clipboard contents of Copy are covered by `src/lib/export.test.ts`, not read back in the browser (it needs a permission prompt). Unknown slugs render the not-found page with `noindex` but HTTP 200 (soft 404, because the page body streams inside Suspense).
+Known gaps: the clipboard contents of Copy are covered by `src/lib/export.test.ts`, not read back in the browser (it needs a permission prompt). Unknown slugs return HTTP 404 (`dynamicParams = false`; every valid page is prerendered). Titles, descriptions, canonicals and the sitemap come from `src/lib/seo.ts`.
 
 ## Data
 

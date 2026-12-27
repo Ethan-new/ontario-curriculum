@@ -1,28 +1,23 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { PageSkeleton } from "@/components/page-skeleton";
 import { Suspense } from "react";
 import { CompareView } from "@/components/compare-view";
 import { getSubject, index } from "@/lib/curriculum";
+import { compareMeta } from "@/lib/seo";
 
 export const generateStaticParams = () =>
   index.subjects.filter((s) => s.courses.filter((c) => c.count).length > 1).map((s) => ({ subject: s.slug }));
 
+// Every valid page is prerendered, so anything else is a real 404.
+export const dynamicParams = false;
+
 export async function generateMetadata({ params }: PageProps<"/[subject]/compare">): Promise<Metadata> {
   const s = getSubject((await params).subject);
-  return s && s.courses.filter((c) => c.count).length > 1 ? { title: `Compare ${s.title}`, description: `See how ${s.title} expectations progress side by side.` } : {};
+  return s ? compareMeta(s) : {};
 }
 
-export default function ComparePage({ params }: PageProps<"/[subject]/compare">) {
-  return (
-    <Suspense fallback={<PageSkeleton />}>
-      <Body params={params} />
-    </Suspense>
-  );
-}
-
-async function Body({ params }: Pick<PageProps<"/[subject]/compare">, "params">) {
+export default async function ComparePage({ params }: PageProps<"/[subject]/compare">) {
   const s = getSubject((await params).subject);
   const courses = s?.courses.filter((c) => c.count).map((c) => ({ slug: c.slug, label: c.code ?? c.label })) ?? [];
   if (!s || courses.length < 2) notFound();

@@ -9,7 +9,6 @@ export const index = indexJson as Index;
 export const getSubject = (slug: string) => index.subjects.find((s) => s.slug === slug);
 
 export async function getCourse(subject: string, course: string): Promise<Course | null> {
-  "use cache";
   // Only slugs listed in the index ever reach the filesystem.
   const ref = getSubject(subject)?.courses.find((c) => c.slug === course);
   if (!ref?.count) return null;
