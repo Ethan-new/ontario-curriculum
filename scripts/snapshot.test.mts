@@ -22,13 +22,14 @@ const raw: Raw = Object.fromEntries(
     item("ui___content_collection", "coll", { sections: ["sB", "sEmpty"] }),
     item("l3___strand", "sB", { title_index: "B", title: "Number", overall_expectations: ["o1"] }),
     item("l3___strand", "sEmpty", { title_index: "Z", title: "Empty", overall_expectations: [] }),
-    item("l4___overall_expectation", "o1", { title_index: "B1", content: "<p>number sense</p>", specific_expectations: ["s1", "s2"] }),
+    item("l4___overall_expectation", "o1", { title_index: "B1", content: "<p>number sense</p>", specific_expectations: ["s1", "s2", "blank"] }),
     item("l5___specific_expectation", "s1", {
       title_index: "B1.1",
       title: "Whole Numbers",
       content: '<p>read <a data-item-id="x" href="">whole numbers</a> to 10&nbsp;000</p><object data-x="1"></object>',
     }),
     item("l5___specific_expectation", "s2", { title_index: "B1.1", content: "<p>duplicate code</p>" }),
+    item("l5___specific_expectation", "blank", { title_index: "B1.3", content: "<p><br></p>" }),
   ].map((i) => [i.system.codename, i]),
 );
 
@@ -61,5 +62,6 @@ test("build walks view → course → collection → strand → expectations", (
   assert.equal(specifics[0].text, "read whole numbers to 10 000");
   const codes = search.rows.map((r) => r[1]);
   assert.deepEqual(search.courses, [["elementary-mathematics/g4-math", "Grade 4 · Mathematics", "4"]]);
-  assert.deepEqual(codes, ["B1", "B1.1", "B1.1-2"], "codes stay unique within a course");
+  assert.deepEqual(codes, ["B1", "B1.1", "B1.1-2"], "codes stay unique within a course, blanks are dropped");
+  assert.deepEqual(search.pdfOnly, [["elementary-mathematics", "Old", null, "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-mathematics"]]);
 });

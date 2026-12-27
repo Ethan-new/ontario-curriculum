@@ -102,7 +102,8 @@ export function buildCourse(raw: Raw, subject: Subject, ref: CourseRef, codename
                 const se = expectation(sp, `${oe.code}.${spi + 1}`);
                 se.code = unique(se.code);
                 return se;
-              }),
+              })
+              .filter((se) => se.text), // the source has a few blank placeholders (ATC4M C2.3)
           };
         })
         .filter((o) => o.text || o.specifics.length),
@@ -162,6 +163,9 @@ export function build(raw: Raw, generatedAt: string): { index: Index; courses: C
       c.strands.flatMap((s) =>
         s.overall.flatMap((o) => [o, ...o.specifics].map((e): [number, string, string] => [ci, e.code, e.title ? `${e.title}: ${e.text}` : e.text])),
       ),
+    ),
+    pdfOnly: subjects.flatMap((s) =>
+      s.courses.filter((c) => !c.count).map((c): [string, string, string | null, string] => [s.slug, c.label, c.grade, c.sourceUrl]),
     ),
   };
   return { index: { generatedAt, subjects }, courses, search };
