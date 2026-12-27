@@ -3,6 +3,7 @@ import { bindings, defineConfig, defineWorker } from "cf/config";
 export default defineConfig({
   worker: defineWorker({
     name: "ontario-curriculum",
+    domains: ["searchontariocurriculum.com", "www.searchontariocurriculum.com"],
     entrypoint: "vinext/server/fetch-handler",
     compatibilityDate: "2026-12-27",
     assets: {
