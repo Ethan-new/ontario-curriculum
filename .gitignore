@@ -42,3 +42,6 @@ next-env.d.ts
 
 # curriculum API cache
 /.cache
+/dist/
+.vinext/
+.cloudflare/
