@@ -1,6 +1,6 @@
 "use client";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { courseTitle } from "@/lib/export";
 import type { Course } from "@/lib/types";
 import { cn } from "@/lib/utils";
@@ -27,17 +27,20 @@ export function CompareView({ subject, subjectTitle, courses }: { subject: strin
   picked.sort((a, b) => order.indexOf(a) - order.indexOf(b));
 
   const [data, setData] = useState<Record<string, Course | "error">>({});
+  const requested = useRef(new Set<string>());
   const key = picked.join(",");
   useEffect(() => {
-    for (const slug of key.split(","))
-      if (!data[slug])
-        fetch(`/data/courses/${subject}/${slug}.json`)
-          .then((r) => (r.ok ? (r.json() as Promise<Course>) : Promise.reject()))
-          .then(
-            (c) => setData((d) => ({ ...d, [slug]: c })),
-            () => setData((d) => ({ ...d, [slug]: "error" })),
-          );
-  }, [key, subject, data]);
+    for (const slug of key.split(",")) {
+      if (requested.current.has(slug)) continue;
+      requested.current.add(slug);
+      fetch(`/data/courses/${subject}/${slug}.json`)
+        .then((r) => (r.ok ? (r.json() as Promise<Course>) : Promise.reject()))
+        .then(
+          (c) => setData((d) => ({ ...d, [slug]: c })),
+          () => setData((d) => ({ ...d, [slug]: "error" })),
+        );
+    }
+  }, [key, subject]);
 
   const toggle = (slug: string) => {
     const next = picked.includes(slug) ? picked.filter((g) => g !== slug) : [...picked, slug].slice(-MAX);
@@ -68,9 +71,19 @@ export function CompareView({ subject, subjectTitle, courses }: { subject: strin
       </div>
       {/* No overflow wrapper: it would become the sticky container for the column headers. */}
       <div className="mt-8">
-        <div className="grid gap-x-6" style={{ gridTemplateColumns: `repeat(${picked.length}, minmax(16rem, 1fr))` }}>
+        {/* Phones stack the courses strand by strand, each cell naming its course. */}
+        <div
+          className="grid grid-cols-1 gap-x-6 md:grid-cols-[repeat(var(--cols),minmax(14rem,1fr))]"
+          style={{ "--cols": picked.length } as CSSProperties}
+        >
           {picked.map((g) => (
-            <h2 key={g} className="sticky top-14 z-10 border-b bg-background py-2 font-semibold">
+            <h2
+              key={g}
+              className={cn(
+                "z-10 border-b bg-background py-2 font-semibold md:sticky md:top-14",
+                data[g] && data[g] !== "error" && "max-md:hidden",
+              )}
+            >
               {courses.find((c) => c.slug === g)?.label}
               {data[g] === "error" && <span className="ml-2 text-sm font-normal text-destructive">failed to load</span>}
               {!data[g] && <span className="ml-2 text-sm font-normal text-muted-foreground">loading…</span>}
@@ -82,6 +95,7 @@ export function CompareView({ subject, subjectTitle, courses }: { subject: strin
               const strand = c && c !== "error" ? c.strands.find((s) => s.letter === letter) : undefined;
               return (
                 <div key={`${letter}-${g}`} className="border-b py-6">
+                  <p className="mb-2 text-sm font-medium text-muted-foreground md:hidden">{courses.find((x) => x.slug === g)?.label}</p>
                   {strand && c && c !== "error" ? (
                     <StrandView
                       strand={strand}

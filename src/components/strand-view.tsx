@@ -7,7 +7,7 @@ import { CopyLink, PickBox } from "./expectation-controls";
 type Ctx = { subject: string; course: string; label: string; compact?: boolean };
 
 function Row({ e, ctx, overall }: { e: Expectation; ctx: Ctx; overall?: boolean }) {
-  const href = `/${ctx.subject}/${ctx.course}#${e.code}`;
+  const linkCls = "pt-[0.2rem] font-mono text-xs font-semibold text-primary hover:underline";
   const text = e.title ? `${e.title}: ${e.text}` : e.text;
   return (
     <div
@@ -22,9 +22,16 @@ function Row({ e, ctx, overall }: { e: Expectation; ctx: Ctx; overall?: boolean 
       )}
     >
       <PickBox item={{ id: idOf(ctx.subject, ctx.course, e.code), code: e.code, text, course: ctx.label }} />
-      <Link href={href} className="pt-[0.2rem] font-mono text-xs font-semibold text-primary hover:underline">
-        {e.code}
-      </Link>
+      {ctx.compact ? (
+        <Link href={`/${ctx.subject}/${ctx.course}#${e.code}`} className={linkCls}>
+          {e.code}
+        </Link>
+      ) : (
+        // Same page: a native hash change moves the :target highlight, <Link> does not.
+        <a href={`#${e.code}`} className={linkCls}>
+          {e.code}
+        </a>
+      )}
       <div className="min-w-0">
         {overall && e.title && <div className="font-semibold">{e.title}</div>}
         {/* html is allowlist-sanitized at snapshot time (scripts/normalize.mts cleanHtml) */}

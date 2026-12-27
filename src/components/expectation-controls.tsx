@@ -28,11 +28,10 @@ export function CopyLink({ code }: { code: string }) {
       title="Copy link"
       onClick={async () => {
         await navigator.clipboard.writeText(`${location.origin}${location.pathname}#${code}`);
-        history.replaceState(history.state, "", `#${code}`);
         setDone(true);
         setTimeout(() => setDone(false), 1200);
       }}
-      className="rounded p-1 text-muted-foreground opacity-0 transition group-hover:opacity-100 group-focus-within:opacity-100 hover:bg-muted focus-visible:opacity-100"
+      className="rounded p-1 text-muted-foreground opacity-0 transition group-hover:opacity-100 group-focus-within:opacity-100 hover:bg-muted focus-visible:opacity-100 pointer-coarse:opacity-100"
     >
       {done ? <Check className="size-3.5" /> : <Link2 className="size-3.5" />}
     </button>

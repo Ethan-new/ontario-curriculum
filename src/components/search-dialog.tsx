@@ -3,7 +3,7 @@ import { useRouter } from "next/navigation";
 import { Fragment, useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
 import { Check, Eye, EyeOff, Plus, Search, SlidersHorizontal, X } from "lucide-react";
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
-import { prepare, search, type Hit } from "@/lib/search";
+import { prepare, search, searchPdfOnly, type Hit } from "@/lib/search";
 import { selection, useSelection } from "@/lib/selection";
 import { stored, storedList } from "@/lib/stored";
 import type { SearchIndex, Subject } from "@/lib/types";
@@ -70,7 +70,7 @@ export function SearchButton({ compact = false }: { compact?: boolean }) {
     >
       <Search className="size-4 shrink-0" />
       <span className="flex-1 truncate">{compact ? "Search expectations…" : "Try “gr4 fractions”, “b2.1” or “snc1w energy”"}</span>
-      <kbd className="rounded border bg-background px-1.5 font-mono text-xs">⌘K</kbd>
+      <kbd className="rounded border bg-background px-1.5 font-mono text-xs pointer-coarse:hidden">/</kbd>
     </button>
   );
 }
@@ -87,13 +87,13 @@ export function SearchDialog({ subjectOptions }: { subjectOptions: SubjectOption
   const picked = useSelection();
   const grades = gradeFilter.useValue();
   const subjects = subjectFilter.useValue();
-  const listRef = useRef<HTMLUListElement>(null);
+  const listRef = useRef<HTMLDivElement>(null);
   const dq = useDeferredValue(q);
 
   useEffect(() => {
     const show = () => setOpen(true);
     const onKey = (e: KeyboardEvent) => {
-      const typing = e.target instanceof HTMLElement && e.target.closest("input, textarea, [contenteditable]");
+      const typing = e.target instanceof HTMLElement && e.target.closest("input:not([data-pick]), textarea, [contenteditable]");
       if ((e.key === "k" && (e.metaKey || e.ctrlKey)) || (e.key === "/" && !typing)) {
         e.preventDefault();
         setOpen(true);
@@ -119,6 +119,7 @@ export function SearchDialog({ subjectOptions }: { subjectOptions: SubjectOption
   const filterCount = grades.length + knownSubjects.length;
   const filter = useMemo(() => ({ grades, subjects: knownSubjects.map((s) => s.slug) }), [grades, knownSubjects]);
   const hits = useMemo(() => (idx ? search(idx, dq, filter) : []), [idx, dq, filter]);
+  const pdfOnly = useMemo(() => (idx ? searchPdfOnly(idx, dq, filter) : []), [idx, dq, filter]);
   const toggle = (store: typeof gradeFilter, v: string) => {
     const cur = store.read();
     store.write(cur.includes(v) ? cur.filter((x) => x !== v) : [...cur, v]);
@@ -177,7 +178,8 @@ export function SearchDialog({ subjectOptions }: { subjectOptions: SubjectOption
             placeholder="Search 14,000+ expectations — try “gr4 fractions”"
             aria-label="Search expectations"
             role="combobox"
-            aria-expanded
+            aria-haspopup="grid"
+            aria-expanded={hits.length > 0}
             aria-controls="search-results"
             aria-activedescendant={hits[active] ? `hit-${active}` : undefined}
             className="h-14 flex-1 bg-transparent text-base outline-none"
@@ -288,56 +290,79 @@ export function SearchDialog({ subjectOptions }: { subjectOptions: SubjectOption
             </div>
           )}
         </div>
-        <ul id="search-results" role="listbox" ref={listRef} className="max-h-[60vh] min-h-0 flex-1 overflow-y-auto p-2">
-          {error && <li className="p-4 text-sm text-destructive">Couldn’t load the search index. Close and try again.</li>}
-          {!error && !idx && <li className="p-4 text-sm text-muted-foreground">Loading index…</li>}
+        <div className="max-h-[60vh] min-h-0 flex-1 overflow-y-auto p-2">
+          {error && !idx && <p className="p-4 text-sm text-destructive">Couldn’t load the search index. Close and try again.</p>}
+          {!error && !idx && <p className="p-4 text-sm text-muted-foreground">Loading index…</p>}
           {idx && dq && !hits.length && (
-            <li className="p-4 text-sm text-muted-foreground">No expectations match “{dq}”{filterCount > 0 && " with these filters"}.</li>
+            <p className="p-4 text-sm text-muted-foreground">No expectations match “{dq}”{filterCount > 0 && " with these filters"}.</p>
           )}
           {idx && !dq && (
-            <li className="p-4 text-sm text-muted-foreground">
+            <p className="p-4 text-sm text-muted-foreground">
               Every word must match. Narrow by grade (<b>gr4</b>), course code (<b>mth1w</b>) or expectation code (<b>b2.1</b>).
               <br />
               <b>↑↓</b> move · <b>Enter</b> open · <b>Shift+Enter</b> add to selection
-            </li>
+            </p>
           )}
-          {hits.map((h, i) => {
-            const on = pickedIds.has(`${h.key}#${h.code}`);
-            return (
-              <li
-                key={`${h.key}#${h.code}`}
-                id={`hit-${i}`}
-                role="option"
-                aria-selected={i === active}
-                // Ignore synthetic moves Chromium fires when results re-render under a still pointer.
-                onMouseMove={(e) => (e.movementX || e.movementY) && setActive(i)}
-                className={cn("flex items-start gap-3 rounded-md px-3 py-2", i === active && "bg-muted")}
-              >
-                <button type="button" onClick={() => go(h)} className="min-w-0 flex-1 text-left">
-                  <div className="flex items-center gap-2 text-xs text-muted-foreground">
-                    <span className="rounded bg-primary/10 px-1.5 font-mono font-medium text-primary">
-                      {h.code}
-                    </span>
-                    <span className="truncate">{h.label}</span>
+          {/* A grid, not a listbox: options may not contain the open and add buttons. */}
+          {hits.length > 0 && (
+            <div id="search-results" role="grid" aria-label="Matching expectations" ref={listRef}>
+              {hits.map((h, i) => {
+                const on = pickedIds.has(`${h.key}#${h.code}`);
+                return (
+                  <div
+                    key={`${h.key}#${h.code}`}
+                    id={`hit-${i}`}
+                    role="row"
+                    aria-selected={i === active}
+                    // Ignore synthetic moves Chromium fires when results re-render under a still pointer.
+                    onMouseMove={(e) => (e.movementX || e.movementY) && setActive(i)}
+                    className={cn("flex items-start gap-3 rounded-md px-3 py-2", i === active && "bg-muted")}
+                  >
+                    <div role="gridcell" className="min-w-0 flex-1">
+                      <button type="button" onClick={() => go(h)} className="w-full text-left">
+                        <div className="flex items-center gap-2 text-xs text-muted-foreground">
+                          <span className="rounded bg-primary/10 px-1.5 font-mono font-medium text-primary">
+                            {h.code}
+                          </span>
+                          <span className="truncate">{h.label}</span>
+                        </div>
+                        <p className="mt-1 line-clamp-2 text-sm">{h.text}</p>
+                      </button>
+                    </div>
+                    <div role="gridcell" className="shrink-0">
+                      <button
+                        type="button"
+                        onClick={() => pick(h)}
+                        aria-label={on ? `Remove ${h.code} from selection` : `Add ${h.code} to selection`}
+                        aria-pressed={on}
+                        className={cn(
+                          "mt-1 grid size-7 place-items-center rounded-md border",
+                          on ? "border-primary bg-primary text-primary-foreground" : "hover:bg-background",
+                        )}
+                      >
+                        {on ? <Check className="size-4" /> : <Plus className="size-4" />}
+                      </button>
+                    </div>
                   </div>
-                  <p className="mt-1 line-clamp-2 text-sm">{h.text}</p>
-                </button>
-                <button
-                  type="button"
-                  onClick={() => pick(h)}
-                  aria-label={on ? `Remove ${h.code} from selection` : `Add ${h.code} to selection`}
-                  aria-pressed={on}
-                  className={cn(
-                    "mt-1 grid size-7 shrink-0 place-items-center rounded-md border",
-                    on ? "border-primary bg-primary text-primary-foreground" : "hover:bg-background",
-                  )}
-                >
-                  {on ? <Check className="size-4" /> : <Plus className="size-4" />}
-                </button>
-              </li>
-            );
-          })}
-        </ul>
+                );
+              })}
+            </div>
+          )}
+        </div>
+        {pdfOnly.length > 0 && (
+          <div className="max-h-28 shrink-0 overflow-y-auto border-t px-6 py-3 text-sm text-muted-foreground">
+            Only published as a PDF, so not searchable here:
+            <ul>
+              {pdfOnly.map((c) => (
+                <li key={c.url + c.label}>
+                  <a href={c.url} target="_blank" rel="noreferrer" className="text-primary hover:underline">
+                    {c.label} ↗
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
       </DialogContent>
     </Dialog>
   );

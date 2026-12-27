@@ -32,5 +32,9 @@ export type Course = CourseRef & {
   strands: Strand[];
 };
 
-/** courses: [key "subject/course", label, grade]; rows: [course index, code, text] */
-export type SearchIndex = { courses: [string, string, string | null][]; rows: [number, string, string][] };
+/** courses: [key "subject/course", label, grade]; rows: [course index, code, text]; pdfOnly: [subject, label, grade, official page] */
+export type SearchIndex = {
+  courses: [string, string, string | null][];
+  rows: [number, string, string][];
+  pdfOnly: [string, string, string | null, string][];
+};

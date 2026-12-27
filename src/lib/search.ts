@@ -8,9 +8,17 @@ export const gradesOf = (grade: string | null) => (grade ? [grade] : SECONDARY_G
 
 type Prepared = { idx: SearchIndex; courseHay: string[]; rowHay: string[]; fsl: boolean[] };
 
-/** lowercase, strip accents, punctuation → spaces, padded so " tok" is a word-prefix test */
+/** lowercase, strip accents, punctuation → spaces (dots stay only inside a word: b1.2), padded so " tok" is a word-prefix test */
 const norm = (s: string) =>
-  " " + s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9.]+/g, " ").trim() + " ";
+  " " +
+  s
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/(^|[^a-z0-9])\.+|\.+(?![a-z0-9])/g, " ")
+    .replace(/[^a-z0-9.]+/g, " ")
+    .trim() +
+  " ";
 
 export function prepare(idx: SearchIndex): Prepared {
   return {
@@ -24,25 +32,38 @@ export function prepare(idx: SearchIndex): Prepared {
 const CODE = /^[a-z]{1,2}\d{1,2}(\.\d{1,2})?$/; // b1, b1.2, oe…
 const GRADE = /\b(?:grade|gr|g)\s*(\d{1,2}|k)\b/g; // "gr4", "grade 4", "g9", "gk"
 
-// shortcut: linear scan over ~15k rows (<10 ms); swap for minisearch if the index grows past ~50k rows
-export function search(p: Prepared, query: string, filter = ANY, limit = 50): Hit[] {
-  let q = norm(query);
+/** Split a query into typed grades ("gr4") and the words that must all match. */
+function parse(query: string) {
   const grades: string[] = [];
-  q = q.replace(GRADE, (_, g: string) => {
+  const rest = norm(query).replace(GRADE, (_, g: string) => {
     grades.push(g === "k" ? "kindergarten" : g);
     return " ";
   });
-  const tokens = q.split(" ").filter((t) => t && t !== ".");
+  return { grades, tokens: rest.split(" ").filter(Boolean) };
+}
+
+const allows = (typed: string[], filter: Filter, subject: string, grade: string | null) =>
+  (!typed.length || gradesOf(grade).some((g) => typed.includes(g.toLowerCase()))) &&
+  (!filter.grades.length || gradesOf(grade).some((g) => filter.grades.includes(g))) &&
+  (!filter.subjects.length || filter.subjects.includes(subject));
+
+/** Courses without digital expectations whose code or name matches, so "mcv4u" isn't a dead end. */
+export function searchPdfOnly({ idx }: Prepared, query: string, filter = ANY) {
+  const { grades, tokens } = parse(query);
+  if (!tokens.length) return [];
+  return idx.pdfOnly
+    .filter(([subject, label, grade]) => allows(grades, filter, subject, grade) && tokens.every((t) => norm(label).includes(" " + t)))
+    .map(([, label, , url]) => ({ label, url }));
+}
+
+// shortcut: linear scan over ~15k rows (<10 ms); swap for minisearch if the index grows past ~50k rows
+export function search(p: Prepared, query: string, filter = ANY, limit = 50): Hit[] {
+  const { grades, tokens } = parse(query);
   if (!tokens.length && !grades.length) return [];
 
   const scored: { row: number; score: number; demoted: boolean; overall: boolean }[] = [];
   const { idx, courseHay, rowHay, fsl } = p;
-  const allowed = idx.courses.map(
-    ([key, , grade]) =>
-      (!grades.length || gradesOf(grade).some((g) => grades.includes(g.toLowerCase()))) &&
-      (!filter.grades.length || gradesOf(grade).some((g) => filter.grades.includes(g))) &&
-      (!filter.subjects.length || filter.subjects.includes(key.slice(0, key.indexOf("/")))),
-  );
+  const allowed = idx.courses.map(([key, , grade]) => allows(grades, filter, key.slice(0, key.indexOf("/")), grade));
   for (let r = 0; r < idx.rows.length; r++) {
     const [ci, code] = idx.rows[r];
     if (!allowed[ci]) continue;
